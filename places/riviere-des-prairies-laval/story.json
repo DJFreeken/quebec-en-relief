@@ -11,6 +11,7 @@
   "liveOverlayStart": 69.7,
   "fadeOutSec": 1.8,
   "timelineYears": [
+    2008,
     2014,
     2019,
     2024,
@@ -19,16 +20,21 @@
   "historicalMaps": [
     {
       "t": 0,
-      "file": "layers/historical/wayback_2014.webp",
+      "file": "layers/historical/canmatrix_2008.webp",
       "fadeDur": 0
     },
     {
-      "t": 20.9,
+      "t": 17.4,
+      "file": "layers/historical/wayback_2014.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 34.9,
       "file": "layers/historical/wayback_2019.webp",
       "fadeDur": 1.8
     },
     {
-      "t": 43.2,
+      "t": 52.3,
       "file": "layers/historical/opentopo_2024.webp",
       "fadeDur": 1.8
     },
@@ -41,14 +47,18 @@
   "yearKeys": [
     [
       0,
+      2008
+    ],
+    [
+      19.2,
       2014
     ],
     [
-      22.7,
+      36.7,
       2019
     ],
     [
-      45.0,
+      54.1,
       2024
     ],
     [

@@ -14,6 +14,7 @@
   "timelineYears": [
     1978,
     1998,
+    2008,
     2014,
     2019,
     2026
@@ -25,17 +26,22 @@
       "fadeDur": 0
     },
     {
-      "t": 21.1,
+      "t": 16.9,
       "file": "layers/historical/topo_1998.webp",
-      "fadeDur": 1.9
+      "fadeDur": 1.8
     },
     {
-      "t": 43.9,
+      "t": 33.8,
+      "file": "layers/historical/canmatrix_2008.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 50.6,
       "file": "layers/historical/wayback_2014.webp",
       "fadeDur": 1.8
     },
     {
-      "t": 64.1,
+      "t": 67.5,
       "file": "layers/historical/wayback_2019.webp",
       "fadeDur": 1.8
     },
@@ -51,15 +57,19 @@
       1978
     ],
     [
-      23.0,
+      18.7,
       1998
     ],
     [
-      45.7,
+      35.6,
+      2008
+    ],
+    [
+      52.4,
       2014
     ],
     [
-      65.9,
+      69.3,
       2019
     ],
     [
