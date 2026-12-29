@@ -1,6 +1,16 @@
 {
-  "defaultId": "centre-ville-mont-royal",
+  "defaultId": "longueuil-topo-31h11",
   "places": [
+    {
+      "id": "longueuil-topo-31h11",
+      "title": "Longueuil · 31H11 (1978–2026)",
+      "region": "Montérégie",
+      "halfKm": 6.9,
+      "lat": 45.5625,
+      "lon": -73.375,
+      "maxElev": 0.6224,
+      "hasPreview": true
+    },
     {
       "id": "centre-ville-mont-royal",
       "title": "Mont-Royal & Centre-ville",
