@@ -1,0 +1,480 @@
+{
+  "title": "Rive-Sud (Longueuil & Brossard)",
+  "lat": 45.495,
+  "lon": -73.495,
+  "halfKm": 7.5,
+  "duration": 76.3,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "liveOverlayStart": 69.7,
+  "fadeOutSec": 1.8,
+  "timelineYears": [
+    2014,
+    2019,
+    2024,
+    2026
+  ],
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/wayback_2014.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 20.9,
+      "file": "layers/historical/wayback_2019.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 43.2,
+      "file": "layers/historical/opentopo_2024.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 69.7,
+      "file": "layers/historical/esri_modern_topo.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "yearKeys": [
+    [
+      0,
+      2014
+    ],
+    [
+      22.7,
+      2019
+    ],
+    [
+      45.0,
+      2024
+    ],
+    [
+      69.7,
+      2026
+    ],
+    [
+      76.3,
+      2026
+    ]
+  ],
+  "historicalEvents": [
+    {
+      "year": "1860:",
+      "caption": "Pont Victoria relie Saint-Lambert à Montréal.",
+      "xKm": -2.89,
+      "zKm": 0.42,
+      "panelYawDeg": -30,
+      "isAreaWide": false,
+      "tStart": 8.5,
+      "tEnd": 12.32,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1930:",
+      "caption": "Pont Jacques-Cartier débouche sur Longueuil.",
+      "xKm": -2.3,
+      "zKm": -3.28,
+      "panelYawDeg": 28,
+      "isAreaWide": false,
+      "tStart": 19.1,
+      "tEnd": 22.92,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1959:",
+      "caption": "Voie maritime du Saint-Laurent inaugurée.",
+      "xKm": -1.68,
+      "zKm": 0.67,
+      "panelYawDeg": -24,
+      "isAreaWide": false,
+      "tStart": 29.7,
+      "tEnd": 33.52,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1970:",
+      "caption": "Parc régional Michel-Chartrand ouvert à Longueuil.",
+      "xKm": 2.34,
+      "zKm": -3.45,
+      "panelYawDeg": 32,
+      "isAreaWide": false,
+      "tStart": 40.3,
+      "tEnd": 44.12,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2019:",
+      "caption": "Pont Samuel-De Champlain ouvre entre Brossard et l'île.",
+      "xKm": -2.22,
+      "zKm": 2.87,
+      "panelYawDeg": -20,
+      "isAreaWide": false,
+      "tStart": 50.9,
+      "tEnd": 54.72,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2023:",
+      "caption": "REM mis en service depuis Brossard.",
+      "xKm": 4.14,
+      "zKm": 5.32,
+      "panelYawDeg": 24,
+      "isAreaWide": false,
+      "tStart": 61.5,
+      "tEnd": 65.32,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1860:",
+      "caption": "Pont Victoria traverse le fleuve Saint-Laurent.",
+      "xKm": -2.89,
+      "zKm": 0.42,
+      "era": "2014"
+    },
+    {
+      "year": "1887:",
+      "caption": "Cocathédrale Saint-Antoine-de-Padoue inaugurée.",
+      "xKm": -1.37,
+      "zKm": -4.9,
+      "era": "2014"
+    },
+    {
+      "year": "1930:",
+      "caption": "Pont Jacques-Cartier relie Longueuil et Montréal.",
+      "xKm": -2.3,
+      "zKm": -3.28,
+      "era": "2014"
+    },
+    {
+      "year": "1959:",
+      "caption": "Écluse de Saint-Lambert sur la Voie maritime.",
+      "xKm": -1.87,
+      "zKm": -0.39,
+      "era": "2019"
+    },
+    {
+      "year": "1967:",
+      "caption": "Station de métro Longueuil ouverte.",
+      "xKm": -2.09,
+      "zKm": -3.34,
+      "era": "2019"
+    },
+    {
+      "year": "1970:",
+      "caption": "Parc Michel-Chartrand protège les boisés.",
+      "xKm": 2.34,
+      "zKm": -3.45,
+      "era": "2019"
+    },
+    {
+      "year": "2006:",
+      "caption": "Quartier DIX30 développé à Brossard.",
+      "xKm": 4.1,
+      "zKm": 5.06,
+      "era": "2024"
+    },
+    {
+      "year": "2019:",
+      "caption": "Pont Samuel-De Champlain inauguré sur le fleuve.",
+      "xKm": -2.22,
+      "zKm": 2.87,
+      "era": "2024"
+    },
+    {
+      "year": "2023:",
+      "caption": "Station terminus Brossard du REM ouverte.",
+      "xKm": 4.14,
+      "zKm": 5.32,
+      "era": "2026"
+    }
+  ],
+  "camShots": [],
+  "flightPath": [
+    {
+      "t": 0.0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 26.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    },
+    {
+      "t": 2.8,
+      "elevDeg": 52,
+      "azimDeg": 0,
+      "dist": 16.0,
+      "lxKm": 0,
+      "ly": 0.08,
+      "lzKm": 0,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 7.1,
+      "elevDeg": 42,
+      "azimDeg": -42,
+      "dist": 14.4,
+      "lxKm": -2.46,
+      "ly": 0.12,
+      "lzKm": 0.36,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 10.4,
+      "elevDeg": 34,
+      "azimDeg": -30,
+      "dist": 12.6,
+      "lxKm": -2.89,
+      "ly": 0.14,
+      "lzKm": 0.42,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 13.4,
+      "elevDeg": 44,
+      "azimDeg": -20,
+      "dist": 14.6,
+      "lxKm": -2.25,
+      "ly": 0.1,
+      "lzKm": 0.33,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 17.7,
+      "elevDeg": 52,
+      "azimDeg": 16,
+      "dist": 14.4,
+      "lxKm": -1.95,
+      "ly": 0.12,
+      "lzKm": -2.79,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 21.0,
+      "elevDeg": 44,
+      "azimDeg": 28,
+      "dist": 12.6,
+      "lxKm": -2.3,
+      "ly": 0.14,
+      "lzKm": -3.28,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 24.0,
+      "elevDeg": 54,
+      "azimDeg": 38,
+      "dist": 14.6,
+      "lxKm": -1.79,
+      "ly": 0.1,
+      "lzKm": -2.56,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 26.1,
+      "elevDeg": 76,
+      "azimDeg": 6.7,
+      "dist": 21.2,
+      "lxKm": -0.59,
+      "ly": 0.06,
+      "lzKm": 0.23,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 28.3,
+      "elevDeg": 42,
+      "azimDeg": -36,
+      "dist": 14.4,
+      "lxKm": -1.43,
+      "ly": 0.12,
+      "lzKm": 0.57,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 31.6,
+      "elevDeg": 34,
+      "azimDeg": -24,
+      "dist": 12.6,
+      "lxKm": -1.68,
+      "ly": 0.14,
+      "lzKm": 0.67,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 34.6,
+      "elevDeg": 44,
+      "azimDeg": -14,
+      "dist": 14.6,
+      "lxKm": -1.31,
+      "ly": 0.1,
+      "lzKm": 0.52,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 38.9,
+      "elevDeg": 52,
+      "azimDeg": 20,
+      "dist": 14.4,
+      "lxKm": 1.99,
+      "ly": 0.12,
+      "lzKm": -2.93,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 42.2,
+      "elevDeg": 44,
+      "azimDeg": 32,
+      "dist": 12.6,
+      "lxKm": 2.34,
+      "ly": 0.14,
+      "lzKm": -3.45,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 45.2,
+      "elevDeg": 54,
+      "azimDeg": 42,
+      "dist": 14.6,
+      "lxKm": 1.83,
+      "ly": 0.1,
+      "lzKm": -2.69,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 47.3,
+      "elevDeg": 76,
+      "azimDeg": 5.6,
+      "dist": 21.2,
+      "lxKm": -0.78,
+      "ly": 0.06,
+      "lzKm": 1.0,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 49.5,
+      "elevDeg": 42,
+      "azimDeg": -32,
+      "dist": 14.4,
+      "lxKm": -1.89,
+      "ly": 0.12,
+      "lzKm": 2.44,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 52.8,
+      "elevDeg": 34,
+      "azimDeg": -20,
+      "dist": 12.6,
+      "lxKm": -2.22,
+      "ly": 0.14,
+      "lzKm": 2.87,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 55.8,
+      "elevDeg": 44,
+      "azimDeg": -10,
+      "dist": 14.6,
+      "lxKm": -1.73,
+      "ly": 0.1,
+      "lzKm": 2.24,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 60.1,
+      "elevDeg": 52,
+      "azimDeg": 12,
+      "dist": 14.4,
+      "lxKm": 3.52,
+      "ly": 0.12,
+      "lzKm": 4.52,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 63.4,
+      "elevDeg": 44,
+      "azimDeg": 24,
+      "dist": 12.6,
+      "lxKm": 4.14,
+      "ly": 0.14,
+      "lzKm": 5.32,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 66.4,
+      "elevDeg": 54,
+      "azimDeg": 34,
+      "dist": 14.6,
+      "lxKm": 3.23,
+      "ly": 0.1,
+      "lzKm": 4.15,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 69.8,
+      "elevDeg": 60,
+      "azimDeg": 4,
+      "dist": 22.0,
+      "lxKm": 0,
+      "ly": 0.04,
+      "lzKm": 0,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 73.4,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.0,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": false
+    },
+    {
+      "t": 76.3,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "title": "Oka & Deux-Montagnes",
+  "lat": 45.475,
+  "lon": -74.06,
+  "halfKm": 7.5,
+  "duration": 76.3,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "liveOverlayStart": 69.7,
+  "fadeOutSec": 1.8,
+  "timelineYears": [
+    2014,
+    2019,
+    2024,
+    2026
+  ],
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/wayback_2014.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 20.9,
+      "file": "layers/historical/wayback_2019.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 43.2,
+      "file": "layers/historical/opentopo_2024.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 69.7,
+      "file": "layers/historical/esri_modern_topo.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "yearKeys": [
+    [
+      0,
+      2014
+    ],
+    [
+      22.7,
+      2019
+    ],
+    [
+      45.0,
+      2024
+    ],
+    [
+      69.7,
+      2026
+    ],
+    [
+      76.3,
+      2026
+    ]
+  ],
+  "historicalEvents": [
+    {
+      "year": "1742:",
+      "caption": "Calvaire d'Oka dressé sur la colline.",
+      "xKm": -2.4,
+      "zKm": -0.28,
+      "panelYawDeg": -30,
+      "isAreaWide": false,
+      "tStart": 8.5,
+      "tEnd": 12.32,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1881:",
+      "caption": "Abbaye d'Oka fondée sur les coteaux.",
+      "xKm": 1.48,
+      "zKm": -0.91,
+      "panelYawDeg": 28,
+      "isAreaWide": false,
+      "tStart": 19.1,
+      "tEnd": 22.92,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1990:",
+      "caption": "Parc national d'Oka protège la Grande Baie.",
+      "xKm": 3.24,
+      "zKm": 0.72,
+      "panelYawDeg": -22,
+      "isAreaWide": false,
+      "tStart": 29.7,
+      "tEnd": 33.52,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "Bac:",
+      "caption": "Traversier Oka–Hudson relie les deux rives.",
+      "xKm": -2.85,
+      "zKm": 1.5,
+      "panelYawDeg": 36,
+      "isAreaWide": false,
+      "tStart": 40.3,
+      "tEnd": 44.12,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "Plage:",
+      "caption": "Plage d'Oka longe le lac des Deux Montagnes.",
+      "xKm": 2.19,
+      "zKm": 1.14,
+      "panelYawDeg": -18,
+      "isAreaWide": false,
+      "tStart": 50.9,
+      "tEnd": 54.72,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "Rive:",
+      "caption": "Pointe-aux-Anglais s'avance vers l'île Bizard.",
+      "xKm": 6.24,
+      "zKm": -1.5,
+      "panelYawDeg": 24,
+      "isAreaWide": false,
+      "tStart": 61.5,
+      "tEnd": 65.32,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1742:",
+      "caption": "Calvaire d'Oka domine le lac.",
+      "xKm": -2.4,
+      "zKm": -0.28,
+      "era": "2014"
+    },
+    {
+      "year": "1881:",
+      "caption": "Abbaye d'Oka établie près des vergers.",
+      "xKm": 1.48,
+      "zKm": -0.91,
+      "era": "2014"
+    },
+    {
+      "year": "1990:",
+      "caption": "Parc national d'Oka protège les marais.",
+      "xKm": 3.24,
+      "zKm": 0.72,
+      "era": "2019"
+    },
+    {
+      "year": "Bac:",
+      "caption": "Traversier Oka–Hudson traverse le lac.",
+      "xKm": -2.85,
+      "zKm": 1.5,
+      "era": "2024"
+    },
+    {
+      "year": "Plage:",
+      "caption": "Plage d'Oka borde la baie sablonneuse.",
+      "xKm": 2.19,
+      "zKm": 1.14,
+      "era": "2026"
+    },
+    {
+      "year": "Est:",
+      "caption": "Grande Baie abrite passerelles et marais.",
+      "xKm": 4.84,
+      "zKm": 0.33,
+      "era": "2026"
+    },
+    {
+      "year": "Ouest:",
+      "caption": "Village d'Oka ouvert sur la rivière.",
+      "xKm": -2.19,
+      "zKm": 1.42,
+      "era": "2026"
+    }
+  ],
+  "camShots": [],
+  "flightPath": [
+    {
+      "t": 0.0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 26.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    },
+    {
+      "t": 2.8,
+      "elevDeg": 52,
+      "azimDeg": 0,
+      "dist": 16.0,
+      "lxKm": 0,
+      "ly": 0.08,
+      "lzKm": 0,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 7.1,
+      "elevDeg": 42,
+      "azimDeg": -42,
+      "dist": 14.4,
+      "lxKm": -2.04,
+      "ly": 0.12,
+      "lzKm": -0.24,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 10.4,
+      "elevDeg": 34,
+      "azimDeg": -30,
+      "dist": 12.6,
+      "lxKm": -2.4,
+      "ly": 0.14,
+      "lzKm": -0.28,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 13.4,
+      "elevDeg": 44,
+      "azimDeg": -20,
+      "dist": 14.6,
+      "lxKm": -1.87,
+      "ly": 0.1,
+      "lzKm": -0.22,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 17.7,
+      "elevDeg": 52,
+      "azimDeg": 16,
+      "dist": 14.4,
+      "lxKm": 1.26,
+      "ly": 0.12,
+      "lzKm": -0.77,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 21.0,
+      "elevDeg": 44,
+      "azimDeg": 28,
+      "dist": 12.6,
+      "lxKm": 1.48,
+      "ly": 0.14,
+      "lzKm": -0.91,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 24.0,
+      "elevDeg": 54,
+      "azimDeg": 38,
+      "dist": 14.6,
+      "lxKm": 1.15,
+      "ly": 0.1,
+      "lzKm": -0.71,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 26.1,
+      "elevDeg": 76,
+      "azimDeg": 6.2,
+      "dist": 21.2,
+      "lxKm": 1.13,
+      "ly": 0.06,
+      "lzKm": 0.25,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 28.3,
+      "elevDeg": 42,
+      "azimDeg": -34,
+      "dist": 14.4,
+      "lxKm": 2.75,
+      "ly": 0.12,
+      "lzKm": 0.61,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 31.6,
+      "elevDeg": 34,
+      "azimDeg": -22,
+      "dist": 12.6,
+      "lxKm": 3.24,
+      "ly": 0.14,
+      "lzKm": 0.72,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 34.6,
+      "elevDeg": 44,
+      "azimDeg": -12,
+      "dist": 14.6,
+      "lxKm": 2.53,
+      "ly": 0.1,
+      "lzKm": 0.56,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 38.9,
+      "elevDeg": 52,
+      "azimDeg": 24,
+      "dist": 14.4,
+      "lxKm": -2.42,
+      "ly": 0.12,
+      "lzKm": 1.27,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 42.2,
+      "elevDeg": 44,
+      "azimDeg": 36,
+      "dist": 12.6,
+      "lxKm": -2.85,
+      "ly": 0.14,
+      "lzKm": 1.5,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 45.2,
+      "elevDeg": 54,
+      "azimDeg": 46,
+      "dist": 14.6,
+      "lxKm": -2.22,
+      "ly": 0.1,
+      "lzKm": 1.17,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 47.3,
+      "elevDeg": 76,
+      "azimDeg": 5.0,
+      "dist": 21.2,
+      "lxKm": 0.77,
+      "ly": 0.06,
+      "lzKm": 0.4,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 49.5,
+      "elevDeg": 42,
+      "azimDeg": -30,
+      "dist": 14.4,
+      "lxKm": 1.86,
+      "ly": 0.12,
+      "lzKm": 0.97,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 52.8,
+      "elevDeg": 34,
+      "azimDeg": -18,
+      "dist": 12.6,
+      "lxKm": 2.19,
+      "ly": 0.14,
+      "lzKm": 1.14,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 55.8,
+      "elevDeg": 44,
+      "azimDeg": -8,
+      "dist": 14.6,
+      "lxKm": 1.71,
+      "ly": 0.1,
+      "lzKm": 0.89,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 60.1,
+      "elevDeg": 52,
+      "azimDeg": 12,
+      "dist": 14.4,
+      "lxKm": 5.3,
+      "ly": 0.12,
+      "lzKm": -1.27,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 63.4,
+      "elevDeg": 44,
+      "azimDeg": 24,
+      "dist": 12.6,
+      "lxKm": 6.24,
+      "ly": 0.14,
+      "lzKm": -1.5,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 66.4,
+      "elevDeg": 54,
+      "azimDeg": 34,
+      "dist": 14.6,
+      "lxKm": 4.87,
+      "ly": 0.1,
+      "lzKm": -1.17,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 69.8,
+      "elevDeg": 60,
+      "azimDeg": 4,
+      "dist": 22.0,
+      "lxKm": 0,
+      "ly": 0.04,
+      "lzKm": 0,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 73.4,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.0,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": false
+    },
+    {
+      "t": 76.3,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    }
+  ]
+}

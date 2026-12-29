@@ -1,0 +1,17 @@
+{
+  "name": "Québec en relief",
+  "short_name": "QC en relief",
+  "description": "120 cartes topographiques et reliefs 3D interactifs des villes du Québec.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#B8B5AF",
+  "theme_color": "#B8B5AF",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

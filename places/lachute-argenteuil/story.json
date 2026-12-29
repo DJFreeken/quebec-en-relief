@@ -1,0 +1,466 @@
+{
+  "title": "Lachute & Rivière du Nord",
+  "lat": 45.655,
+  "lon": -74.345,
+  "halfKm": 7.5,
+  "duration": 76.3,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "liveOverlayStart": 69.7,
+  "fadeOutSec": 1.8,
+  "timelineYears": [
+    2014,
+    2019,
+    2024,
+    2026
+  ],
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/wayback_2014.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 20.9,
+      "file": "layers/historical/wayback_2019.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 43.2,
+      "file": "layers/historical/opentopo_2024.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 69.7,
+      "file": "layers/historical/esri_modern_topo.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "yearKeys": [
+    [
+      0,
+      2014
+    ],
+    [
+      22.7,
+      2019
+    ],
+    [
+      45.0,
+      2024
+    ],
+    [
+      69.7,
+      2026
+    ],
+    [
+      76.3,
+      2026
+    ]
+  ],
+  "historicalEvents": [
+    {
+      "year": "1804:",
+      "caption": "Première meunerie bâtie sur la chute.",
+      "xKm": 0.72,
+      "zKm": -0.13,
+      "panelYawDeg": -28,
+      "isAreaWide": false,
+      "tStart": 8.5,
+      "tEnd": 12.32,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1876:",
+      "caption": "Chemin de fer traverse la rivière du Nord.",
+      "xKm": 0.86,
+      "zKm": 0.28,
+      "panelYawDeg": 32,
+      "isAreaWide": false,
+      "tStart": 19.1,
+      "tEnd": 22.92,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "Nord:",
+      "caption": "Brownsburg-Chatham au pied des Laurentides.",
+      "xKm": -5.45,
+      "zKm": -2.39,
+      "panelYawDeg": -22,
+      "isAreaWide": false,
+      "tStart": 29.7,
+      "tEnd": 33.52,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "Parc:",
+      "caption": "Parc Barron longe la rivière du Nord.",
+      "xKm": 1.44,
+      "zKm": -0.0,
+      "panelYawDeg": 26,
+      "isAreaWide": false,
+      "tStart": 40.3,
+      "tEnd": 44.12,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "Est:",
+      "caption": "Rivière du Nord serpente vers Mirabel.",
+      "xKm": 4.28,
+      "zKm": 0.89,
+      "panelYawDeg": -34,
+      "isAreaWide": false,
+      "tStart": 50.9,
+      "tEnd": 54.72,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "Sud:",
+      "caption": "Plaine agricole vers Saint-André-d'Argenteuil.",
+      "xKm": 0.23,
+      "zKm": 4.78,
+      "panelYawDeg": 20,
+      "isAreaWide": false,
+      "tStart": 61.5,
+      "tEnd": 65.32,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1804:",
+      "caption": "Première meunerie exploitant la chute à Lachute.",
+      "xKm": 0.72,
+      "zKm": -0.13,
+      "era": "2014"
+    },
+    {
+      "year": "1876:",
+      "caption": "Voie ferrée relie Lachute à Montréal.",
+      "xKm": 0.86,
+      "zKm": 0.28,
+      "era": "2014"
+    },
+    {
+      "year": "Nord:",
+      "caption": "Brownsburg-Chatham adossé aux Laurentides.",
+      "xKm": -5.45,
+      "zKm": -2.39,
+      "era": "2019"
+    },
+    {
+      "year": "Parc:",
+      "caption": "Parc Barron borde la rivière du Nord.",
+      "xKm": 1.44,
+      "zKm": -0.0,
+      "era": "2019"
+    },
+    {
+      "year": "Coteau:",
+      "caption": "Contreforts laurentiens s'élèvent au nord.",
+      "xKm": -0.78,
+      "zKm": -4.79,
+      "era": "2024"
+    },
+    {
+      "year": "Ouest:",
+      "caption": "Ruisseau de l'Ouest traverse Chatham.",
+      "xKm": -5.21,
+      "zKm": 0.33,
+      "era": "2024"
+    },
+    {
+      "year": "Sud:",
+      "caption": "Vallée agricole vers Saint-André-d'Argenteuil.",
+      "xKm": 0.23,
+      "zKm": 4.78,
+      "era": "2026"
+    }
+  ],
+  "camShots": [],
+  "flightPath": [
+    {
+      "t": 0.0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 26.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    },
+    {
+      "t": 2.8,
+      "elevDeg": 52,
+      "azimDeg": 0,
+      "dist": 16.0,
+      "lxKm": 0,
+      "ly": 0.08,
+      "lzKm": 0,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 7.1,
+      "elevDeg": 42,
+      "azimDeg": -40,
+      "dist": 14.4,
+      "lxKm": 0.61,
+      "ly": 0.12,
+      "lzKm": -0.11,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 10.4,
+      "elevDeg": 34,
+      "azimDeg": -28,
+      "dist": 12.6,
+      "lxKm": 0.72,
+      "ly": 0.14,
+      "lzKm": -0.13,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 13.4,
+      "elevDeg": 44,
+      "azimDeg": -18,
+      "dist": 14.6,
+      "lxKm": 0.56,
+      "ly": 0.1,
+      "lzKm": -0.1,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 17.7,
+      "elevDeg": 52,
+      "azimDeg": 20,
+      "dist": 14.4,
+      "lxKm": 0.73,
+      "ly": 0.12,
+      "lzKm": 0.24,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 21.0,
+      "elevDeg": 44,
+      "azimDeg": 32,
+      "dist": 12.6,
+      "lxKm": 0.86,
+      "ly": 0.14,
+      "lzKm": 0.28,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 24.0,
+      "elevDeg": 54,
+      "azimDeg": 42,
+      "dist": 14.6,
+      "lxKm": 0.67,
+      "ly": 0.1,
+      "lzKm": 0.22,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 26.1,
+      "elevDeg": 76,
+      "azimDeg": 6.2,
+      "dist": 21.2,
+      "lxKm": -1.91,
+      "ly": 0.06,
+      "lzKm": -0.84,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 28.3,
+      "elevDeg": 42,
+      "azimDeg": -34,
+      "dist": 14.4,
+      "lxKm": -4.63,
+      "ly": 0.12,
+      "lzKm": -2.03,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 31.6,
+      "elevDeg": 34,
+      "azimDeg": -22,
+      "dist": 12.6,
+      "lxKm": -5.45,
+      "ly": 0.14,
+      "lzKm": -2.39,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 34.6,
+      "elevDeg": 44,
+      "azimDeg": -12,
+      "dist": 14.6,
+      "lxKm": -4.25,
+      "ly": 0.1,
+      "lzKm": -1.86,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 38.9,
+      "elevDeg": 52,
+      "azimDeg": 14,
+      "dist": 14.4,
+      "lxKm": 1.22,
+      "ly": 0.12,
+      "lzKm": -0.0,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 42.2,
+      "elevDeg": 44,
+      "azimDeg": 26,
+      "dist": 12.6,
+      "lxKm": 1.44,
+      "ly": 0.14,
+      "lzKm": -0.0,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 45.2,
+      "elevDeg": 54,
+      "azimDeg": 36,
+      "dist": 14.6,
+      "lxKm": 1.12,
+      "ly": 0.1,
+      "lzKm": -0.0,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 47.3,
+      "elevDeg": 76,
+      "azimDeg": 9.5,
+      "dist": 21.2,
+      "lxKm": 1.5,
+      "ly": 0.06,
+      "lzKm": 0.31,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 49.5,
+      "elevDeg": 42,
+      "azimDeg": -46,
+      "dist": 14.4,
+      "lxKm": 3.64,
+      "ly": 0.12,
+      "lzKm": 0.76,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 52.8,
+      "elevDeg": 34,
+      "azimDeg": -34,
+      "dist": 12.6,
+      "lxKm": 4.28,
+      "ly": 0.14,
+      "lzKm": 0.89,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 55.8,
+      "elevDeg": 44,
+      "azimDeg": -24,
+      "dist": 14.6,
+      "lxKm": 3.34,
+      "ly": 0.1,
+      "lzKm": 0.69,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 60.1,
+      "elevDeg": 52,
+      "azimDeg": 8,
+      "dist": 14.4,
+      "lxKm": 0.2,
+      "ly": 0.12,
+      "lzKm": 4.06,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 63.4,
+      "elevDeg": 44,
+      "azimDeg": 20,
+      "dist": 12.6,
+      "lxKm": 0.23,
+      "ly": 0.14,
+      "lzKm": 4.78,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 66.4,
+      "elevDeg": 54,
+      "azimDeg": 30,
+      "dist": 14.6,
+      "lxKm": 0.18,
+      "ly": 0.1,
+      "lzKm": 3.73,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 69.8,
+      "elevDeg": 60,
+      "azimDeg": 4,
+      "dist": 22.0,
+      "lxKm": 0,
+      "ly": 0.04,
+      "lzKm": 0,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 73.4,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.0,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": false
+    },
+    {
+      "t": 76.3,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    }
+  ]
+}

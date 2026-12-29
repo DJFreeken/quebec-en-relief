@@ -1,0 +1,192 @@
+{
+  "title": "Saint-Félicien",
+  "region": "Le Domaine-du-Roy",
+  "population": 10224,
+  "lat": 48.65,
+  "lon": -72.45,
+  "halfKm": 5.0,
+  "duration": 42.0,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "liveOverlayStart": 34.5,
+  "fadeOutSec": 1.8,
+  "timelineYears": [
+    2014,
+    2019,
+    2026
+  ],
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/wayback_2014.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 14.2,
+      "file": "layers/historical/wayback_2019.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 34.5,
+      "file": "layers/historical/esri_modern_topo.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "yearKeys": [
+    [
+      0,
+      2014
+    ],
+    [
+      16.0,
+      2019
+    ],
+    [
+      34.5,
+      2026
+    ],
+    [
+      42.0,
+      2026
+    ]
+  ],
+  "historicalEvents": [
+    {
+      "year": "10 224 hab.",
+      "caption": "Saint-Félicien, Le Domaine-du-Roy.",
+      "xKm": 0.0,
+      "zKm": 0.0,
+      "panelYawDeg": -24,
+      "isAreaWide": false,
+      "tStart": 7.5,
+      "tEnd": 11.4,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "243 m",
+      "caption": "Dénivelé local d'environ 143 m.",
+      "xKm": 0.6,
+      "zKm": -0.5,
+      "panelYawDeg": 28,
+      "isAreaWide": false,
+      "tStart": 19.5,
+      "tEnd": 23.4,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "10 224 hab.",
+      "caption": "Saint-Félicien — Le Domaine-du-Roy.",
+      "xKm": 0.0,
+      "zKm": 0.0,
+      "era": "2026"
+    }
+  ],
+  "camShots": [],
+  "flightPath": [
+    {
+      "t": 0.0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 26.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    },
+    {
+      "t": 3.0,
+      "elevDeg": 50,
+      "azimDeg": -10,
+      "dist": 16.5,
+      "lxKm": 0,
+      "ly": 0.08,
+      "lzKm": 0,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 9.4,
+      "elevDeg": 36,
+      "azimDeg": -24,
+      "dist": 13.5,
+      "lxKm": 0,
+      "ly": 0.12,
+      "lzKm": 0,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 15.0,
+      "elevDeg": 68,
+      "azimDeg": 8,
+      "dist": 20.5,
+      "lxKm": 0,
+      "ly": 0.06,
+      "lzKm": 0,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 21.4,
+      "elevDeg": 40,
+      "azimDeg": 28,
+      "dist": 14.0,
+      "lxKm": 0.6,
+      "ly": 0.12,
+      "lzKm": -0.5,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 28.5,
+      "elevDeg": 56,
+      "azimDeg": -12,
+      "dist": 18.0,
+      "lxKm": 0,
+      "ly": 0.06,
+      "lzKm": 0,
+      "fov": 32.6,
+      "hold": false
+    },
+    {
+      "t": 34.6,
+      "elevDeg": 62,
+      "azimDeg": 4,
+      "dist": 22.0,
+      "lxKm": 0,
+      "ly": 0.04,
+      "lzKm": 0,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 39.2,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.0,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": false
+    },
+    {
+      "t": 42.0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    }
+  ]
+}

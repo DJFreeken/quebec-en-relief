@@ -1,0 +1,480 @@
+{
+  "title": "Mont Saint-Hilaire",
+  "lat": 45.552,
+  "lon": -73.153,
+  "halfKm": 5.0,
+  "duration": 76.3,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "liveOverlayStart": 69.7,
+  "fadeOutSec": 1.8,
+  "timelineYears": [
+    2014,
+    2019,
+    2024,
+    2026
+  ],
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/wayback_2014.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 20.9,
+      "file": "layers/historical/wayback_2019.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 43.2,
+      "file": "layers/historical/opentopo_2024.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 69.7,
+      "file": "layers/historical/esri_modern_topo.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "yearKeys": [
+    [
+      0,
+      2014
+    ],
+    [
+      22.7,
+      2019
+    ],
+    [
+      45.0,
+      2024
+    ],
+    [
+      69.7,
+      2026
+    ],
+    [
+      76.3,
+      2026
+    ]
+  ],
+  "historicalEvents": [
+    {
+      "year": "1837:",
+      "caption": "Église de Saint-Hilaire bâtie près du Richelieu.",
+      "xKm": -3.73,
+      "zKm": -1.17,
+      "panelYawDeg": -32,
+      "isAreaWide": false,
+      "tStart": 8.5,
+      "tEnd": 12.32,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1860:",
+      "caption": "Manoir Rouville-Campbell élevé sur la rive.",
+      "xKm": -3.59,
+      "zKm": -0.82,
+      "panelYawDeg": 24,
+      "isAreaWide": false,
+      "tStart": 19.1,
+      "tEnd": 22.92,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1958:",
+      "caption": "Université McGill fonde la réserve Gault.",
+      "xKm": -0.7,
+      "zKm": 1.16,
+      "panelYawDeg": -22,
+      "isAreaWide": false,
+      "tStart": 29.7,
+      "tEnd": 33.52,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1978:",
+      "caption": "Mont Saint-Hilaire reconnu réserve de biosphère.",
+      "xKm": 0.08,
+      "zKm": -0.17,
+      "panelYawDeg": 36,
+      "isAreaWide": false,
+      "tStart": 40.3,
+      "tEnd": 44.12,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "414 m:",
+      "caption": "Sommet Pain de Sucre domine la plaine.",
+      "xKm": -0.48,
+      "zKm": -0.38,
+      "panelYawDeg": -40,
+      "isAreaWide": false,
+      "tStart": 50.9,
+      "tEnd": 54.72,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "Lac:",
+      "caption": "Lac Hertel occupe le cœur du massif.",
+      "xKm": 0.11,
+      "zKm": 0.98,
+      "panelYawDeg": 18,
+      "isAreaWide": false,
+      "tStart": 61.5,
+      "tEnd": 65.32,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1837:",
+      "caption": "Église de Saint-Hilaire bâtie près du Richelieu.",
+      "xKm": -3.73,
+      "zKm": -1.17,
+      "era": "2014"
+    },
+    {
+      "year": "1860:",
+      "caption": "Manoir Rouville-Campbell élevé sur la rive.",
+      "xKm": -3.59,
+      "zKm": -0.82,
+      "era": "2014"
+    },
+    {
+      "year": "1958:",
+      "caption": "Réserve naturelle Gault protégée par McGill.",
+      "xKm": -0.7,
+      "zKm": 1.16,
+      "era": "2019"
+    },
+    {
+      "year": "1978:",
+      "caption": "Première réserve de biosphère UNESCO au Canada.",
+      "xKm": 0.08,
+      "zKm": -0.17,
+      "era": "2024"
+    },
+    {
+      "year": "414 m:",
+      "caption": "Sommet Pain de Sucre domine le Richelieu.",
+      "xKm": -0.48,
+      "zKm": -0.38,
+      "era": "2026"
+    },
+    {
+      "year": "Lac:",
+      "caption": "Lac Hertel niché au centre du massif.",
+      "xKm": 0.11,
+      "zKm": 0.98,
+      "era": "2026"
+    },
+    {
+      "year": "Rive:",
+      "caption": "Rivière Richelieu longe Beloeil à l'ouest.",
+      "xKm": -3.78,
+      "zKm": -1.78,
+      "era": "2026"
+    },
+    {
+      "year": "Nord:",
+      "caption": "Sommet Dieppe ouvre sur la vallée.",
+      "xKm": -0.31,
+      "zKm": -1.28,
+      "era": "2026"
+    },
+    {
+      "year": "Sud:",
+      "caption": "Vergers de pommes bordent les pentes sud.",
+      "xKm": -0.62,
+      "zKm": 2.56,
+      "era": "2026"
+    }
+  ],
+  "camShots": [],
+  "flightPath": [
+    {
+      "t": 0.0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 26.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    },
+    {
+      "t": 2.8,
+      "elevDeg": 52,
+      "azimDeg": 0,
+      "dist": 16.0,
+      "lxKm": 0,
+      "ly": 0.08,
+      "lzKm": 0,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 7.1,
+      "elevDeg": 42,
+      "azimDeg": -44,
+      "dist": 14.4,
+      "lxKm": -3.17,
+      "ly": 0.12,
+      "lzKm": -0.99,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 10.4,
+      "elevDeg": 34,
+      "azimDeg": -32,
+      "dist": 12.6,
+      "lxKm": -3.73,
+      "ly": 0.14,
+      "lzKm": -1.17,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 13.4,
+      "elevDeg": 44,
+      "azimDeg": -22,
+      "dist": 14.6,
+      "lxKm": -2.91,
+      "ly": 0.1,
+      "lzKm": -0.91,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 17.7,
+      "elevDeg": 52,
+      "azimDeg": 12,
+      "dist": 14.4,
+      "lxKm": -3.05,
+      "ly": 0.12,
+      "lzKm": -0.7,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 21.0,
+      "elevDeg": 44,
+      "azimDeg": 24,
+      "dist": 12.6,
+      "lxKm": -3.59,
+      "ly": 0.14,
+      "lzKm": -0.82,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 24.0,
+      "elevDeg": 54,
+      "azimDeg": 34,
+      "dist": 14.6,
+      "lxKm": -2.8,
+      "ly": 0.1,
+      "lzKm": -0.64,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 26.1,
+      "elevDeg": 76,
+      "azimDeg": 6.2,
+      "dist": 21.2,
+      "lxKm": -0.24,
+      "ly": 0.06,
+      "lzKm": 0.41,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 28.3,
+      "elevDeg": 42,
+      "azimDeg": -34,
+      "dist": 14.4,
+      "lxKm": -0.59,
+      "ly": 0.12,
+      "lzKm": 0.99,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 31.6,
+      "elevDeg": 34,
+      "azimDeg": -22,
+      "dist": 12.6,
+      "lxKm": -0.7,
+      "ly": 0.14,
+      "lzKm": 1.16,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 34.6,
+      "elevDeg": 44,
+      "azimDeg": -12,
+      "dist": 14.6,
+      "lxKm": -0.55,
+      "ly": 0.1,
+      "lzKm": 0.9,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 38.9,
+      "elevDeg": 52,
+      "azimDeg": 24,
+      "dist": 14.4,
+      "lxKm": 0.07,
+      "ly": 0.12,
+      "lzKm": -0.14,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 42.2,
+      "elevDeg": 44,
+      "azimDeg": 36,
+      "dist": 12.6,
+      "lxKm": 0.08,
+      "ly": 0.14,
+      "lzKm": -0.17,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 45.2,
+      "elevDeg": 54,
+      "azimDeg": 46,
+      "dist": 14.6,
+      "lxKm": 0.06,
+      "ly": 0.1,
+      "lzKm": -0.13,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 47.3,
+      "elevDeg": 76,
+      "azimDeg": 11.2,
+      "dist": 21.2,
+      "lxKm": -0.17,
+      "ly": 0.06,
+      "lzKm": -0.13,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 49.5,
+      "elevDeg": 42,
+      "azimDeg": -52,
+      "dist": 14.4,
+      "lxKm": -0.41,
+      "ly": 0.12,
+      "lzKm": -0.32,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 52.8,
+      "elevDeg": 34,
+      "azimDeg": -40,
+      "dist": 12.6,
+      "lxKm": -0.48,
+      "ly": 0.14,
+      "lzKm": -0.38,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 55.8,
+      "elevDeg": 44,
+      "azimDeg": -30,
+      "dist": 14.6,
+      "lxKm": -0.37,
+      "ly": 0.1,
+      "lzKm": -0.3,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 60.1,
+      "elevDeg": 52,
+      "azimDeg": 6,
+      "dist": 14.4,
+      "lxKm": 0.09,
+      "ly": 0.12,
+      "lzKm": 0.83,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 63.4,
+      "elevDeg": 44,
+      "azimDeg": 18,
+      "dist": 12.6,
+      "lxKm": 0.11,
+      "ly": 0.14,
+      "lzKm": 0.98,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 66.4,
+      "elevDeg": 54,
+      "azimDeg": 28,
+      "dist": 14.6,
+      "lxKm": 0.09,
+      "ly": 0.1,
+      "lzKm": 0.76,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 69.8,
+      "elevDeg": 60,
+      "azimDeg": 4,
+      "dist": 22.0,
+      "lxKm": 0,
+      "ly": 0.04,
+      "lzKm": 0,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 73.4,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.0,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": false
+    },
+    {
+      "t": 76.3,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    }
+  ]
+}

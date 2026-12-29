@@ -1,0 +1,1019 @@
+[
+  {
+    "id": "montreal",
+    "title": "Montréal",
+    "pop": 1895211,
+    "lat": 45.5033,
+    "lon": -73.5868,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q340"
+  },
+  {
+    "id": "quebec",
+    "title": "Québec",
+    "pop": 574482,
+    "lat": 46.8161,
+    "lon": -71.2242,
+    "parent": "agglomération de Québec",
+    "qid": "Q2145"
+  },
+  {
+    "id": "laval",
+    "title": "Laval",
+    "pop": 450629,
+    "lat": 45.5833,
+    "lon": -73.75,
+    "parent": "Québec",
+    "qid": "Q141810"
+  },
+  {
+    "id": "gatineau",
+    "title": "Gatineau",
+    "pop": 298126,
+    "lat": 45.4833,
+    "lon": -75.65,
+    "parent": "Outaouais",
+    "qid": "Q141844"
+  },
+  {
+    "id": "longueuil",
+    "title": "Longueuil",
+    "pop": 261516,
+    "lat": 45.5141,
+    "lon": -73.438,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q139398"
+  },
+  {
+    "id": "sherbrooke",
+    "title": "Sherbrooke",
+    "pop": 181360,
+    "lat": 45.4,
+    "lon": -71.9,
+    "parent": "Estrie",
+    "qid": "Q139473"
+  },
+  {
+    "id": "levis",
+    "title": "Lévis",
+    "pop": 156225,
+    "lat": 46.8,
+    "lon": -71.1833,
+    "parent": "Chaudière-Appalaches",
+    "qid": "Q139208"
+  },
+  {
+    "id": "saguenay",
+    "title": "Saguenay",
+    "pop": 148886,
+    "lat": 48.4167,
+    "lon": -71.0667,
+    "parent": "Saguenay–Lac-Saint-Jean",
+    "qid": "Q139229"
+  },
+  {
+    "id": "trois-rivieres",
+    "title": "Trois-Rivières",
+    "pop": 144472,
+    "lat": 46.35,
+    "lon": -72.55,
+    "parent": "Mauricie",
+    "qid": "Q44012"
+  },
+  {
+    "id": "terrebonne",
+    "title": "Terrebonne",
+    "pop": 123182,
+    "lat": 45.7,
+    "lon": -73.6333,
+    "parent": "Les Moulins",
+    "qid": "Q139190"
+  },
+  {
+    "id": "tetreaultville",
+    "title": "Tétreaultville",
+    "pop": 119944,
+    "lat": 45.6031,
+    "lon": -73.5253,
+    "parent": "Mercier–Hochelaga-Maisonneuve",
+    "qid": "Q18534081"
+  },
+  {
+    "id": "saint-jean-sur-richelieu",
+    "title": "Saint-Jean-sur-Richelieu",
+    "pop": 99494,
+    "lat": 45.3056,
+    "lon": -73.2536,
+    "parent": "Le Haut-Richelieu",
+    "qid": "Q141977"
+  },
+  {
+    "id": "brossard",
+    "title": "Brossard",
+    "pop": 91693,
+    "lat": 45.4667,
+    "lon": -73.45,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q139104"
+  },
+  {
+    "id": "repentigny",
+    "title": "Repentigny",
+    "pop": 87980,
+    "lat": 45.7333,
+    "lon": -73.4667,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q139427"
+  },
+  {
+    "id": "drummondville",
+    "title": "Drummondville",
+    "pop": 82790,
+    "lat": 45.8833,
+    "lon": -72.4833,
+    "parent": "Drummond",
+    "qid": "Q141940"
+  },
+  {
+    "id": "saint-jerome",
+    "title": "Saint-Jérôme",
+    "pop": 82274,
+    "lat": 45.7833,
+    "lon": -74.0,
+    "parent": "La Rivière-du-Nord",
+    "qid": "Q141724"
+  },
+  {
+    "id": "granby",
+    "title": "Granby",
+    "pop": 70329,
+    "lat": 45.4,
+    "lon": -72.7333,
+    "parent": "La Haute-Yamaska",
+    "qid": "Q141881"
+  },
+  {
+    "id": "mirabel",
+    "title": "Mirabel",
+    "pop": 64973,
+    "lat": 45.65,
+    "lon": -74.0833,
+    "parent": "Laurentides",
+    "qid": "Q141921"
+  },
+  {
+    "id": "blainville",
+    "title": "Blainville",
+    "pop": 61114,
+    "lat": 45.6667,
+    "lon": -73.8833,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q139568"
+  },
+  {
+    "id": "saint-hyacinthe",
+    "title": "Saint-Hyacinthe",
+    "pop": 59448,
+    "lat": 45.6167,
+    "lon": -72.95,
+    "parent": "Les Maskoutains",
+    "qid": "Q141873"
+  },
+  {
+    "id": "mascouche",
+    "title": "Mascouche",
+    "pop": 54540,
+    "lat": 45.7497,
+    "lon": -73.5996,
+    "parent": "Québec",
+    "qid": "Q141748"
+  },
+  {
+    "id": "chateauguay",
+    "title": "Châteauguay",
+    "pop": 52320,
+    "lat": 45.3833,
+    "lon": -73.75,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q141522"
+  },
+  {
+    "id": "dollard-des-ormeaux",
+    "title": "Dollard-des-Ormeaux",
+    "pop": 50171,
+    "lat": 45.4833,
+    "lon": -73.8167,
+    "parent": "agglomération de Montréal",
+    "qid": "Q141998"
+  },
+  {
+    "id": "rimouski",
+    "title": "Rimouski",
+    "pop": 50019,
+    "lat": 48.45,
+    "lon": -68.5333,
+    "parent": "Rimouski-Neigette",
+    "qid": "Q1336"
+  },
+  {
+    "id": "shawinigan",
+    "title": "Shawinigan",
+    "pop": 49620,
+    "lat": 46.5667,
+    "lon": -72.75,
+    "parent": "Mauricie",
+    "qid": "Q141980"
+  },
+  {
+    "id": "victoriaville",
+    "title": "Victoriaville",
+    "pop": 48790,
+    "lat": 46.05,
+    "lon": -71.9667,
+    "parent": "Arthabaska",
+    "qid": "Q141731"
+  },
+  {
+    "id": "saint-eustache",
+    "title": "Saint-Eustache",
+    "pop": 46398,
+    "lat": 45.5667,
+    "lon": -73.9,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q141505"
+  },
+  {
+    "id": "vaudreuil-dorion",
+    "title": "Vaudreuil-Dorion",
+    "pop": 45442,
+    "lat": 45.4,
+    "lon": -74.0333,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q141711"
+  },
+  {
+    "id": "salaberry-de-valleyfield",
+    "title": "Salaberry-de-Valleyfield",
+    "pop": 44561,
+    "lat": 45.25,
+    "lon": -74.1333,
+    "parent": "Beauharnois-Salaberry",
+    "qid": "Q142039"
+  },
+  {
+    "id": "rouyn-noranda",
+    "title": "Rouyn-Noranda",
+    "pop": 42827,
+    "lat": 48.2333,
+    "lon": -79.0167,
+    "parent": "Abitibi-Témiscamingue",
+    "qid": "Q141804"
+  },
+  {
+    "id": "boucherville",
+    "title": "Boucherville",
+    "pop": 42425,
+    "lat": 45.6,
+    "lon": -73.45,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q141924"
+  },
+  {
+    "id": "sorel-tracy",
+    "title": "Sorel-Tracy",
+    "pop": 35849,
+    "lat": 46.0333,
+    "lon": -73.1167,
+    "parent": "Pierre-De Saurel",
+    "qid": "Q142010"
+  },
+  {
+    "id": "pointe-claire",
+    "title": "Pointe-Claire",
+    "pop": 35429,
+    "lat": 45.45,
+    "lon": -73.8167,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q142271"
+  },
+  {
+    "id": "saint-georges",
+    "title": "Saint-Georges",
+    "pop": 33546,
+    "lat": 46.1167,
+    "lon": -70.6667,
+    "parent": "Beauce-Sartigan",
+    "qid": "Q143227"
+  },
+  {
+    "id": "val-d-or",
+    "title": "Val-d'Or",
+    "pop": 32978,
+    "lat": 48.1019,
+    "lon": -77.7892,
+    "parent": "La Vallée-de-l'Or",
+    "qid": "Q141937"
+  },
+  {
+    "id": "chambly",
+    "title": "Chambly",
+    "pop": 31692,
+    "lat": 45.45,
+    "lon": -73.2833,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q142069"
+  },
+  {
+    "id": "saint-constant",
+    "title": "Saint-Constant",
+    "pop": 31311,
+    "lat": 45.3667,
+    "lon": -73.5667,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q142064"
+  },
+  {
+    "id": "sainte-julie",
+    "title": "Sainte-Julie",
+    "pop": 30413,
+    "lat": 45.5833,
+    "lon": -73.3333,
+    "parent": "Marguerite-D'Youville",
+    "qid": "Q142156"
+  },
+  {
+    "id": "alma",
+    "title": "Alma",
+    "pop": 30331,
+    "lat": 48.55,
+    "lon": -71.65,
+    "parent": "Lac-Saint-Jean-Est",
+    "qid": "Q141973"
+  },
+  {
+    "id": "boisbriand",
+    "title": "Boisbriand",
+    "pop": 29229,
+    "lat": 45.6167,
+    "lon": -73.8333,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q139474"
+  },
+  {
+    "id": "magog",
+    "title": "Magog",
+    "pop": 28790,
+    "lat": 45.2667,
+    "lon": -72.15,
+    "parent": "Memphrémagog",
+    "qid": "Q142004"
+  },
+  {
+    "id": "la-prairie",
+    "title": "La Prairie",
+    "pop": 27015,
+    "lat": 45.4167,
+    "lon": -73.5,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q142092"
+  },
+  {
+    "id": "sainte-therese",
+    "title": "Sainte-Thérèse",
+    "pop": 27003,
+    "lat": 45.6403,
+    "lon": -73.8431,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q142087"
+  },
+  {
+    "id": "thetford-mines",
+    "title": "Thetford Mines",
+    "pop": 26684,
+    "lat": 46.1,
+    "lon": -71.3,
+    "parent": "Les Appalaches",
+    "qid": "Q141995"
+  },
+  {
+    "id": "saint-bruno-de-montarville",
+    "title": "Saint-Bruno-de-Montarville",
+    "pop": 26643,
+    "lat": 45.5333,
+    "lon": -73.35,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q142333"
+  },
+  {
+    "id": "saint-linlaurentides",
+    "title": "Saint-Lin–Laurentides",
+    "pop": 25908,
+    "lat": 45.85,
+    "lon": -73.7667,
+    "parent": "Montcalm",
+    "qid": "Q142072"
+  },
+  {
+    "id": "belil",
+    "title": "Belœil",
+    "pop": 24775,
+    "lat": 45.5667,
+    "lon": -73.2,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q138841"
+  },
+  {
+    "id": "sept-iles",
+    "title": "Sept-Îles",
+    "pop": 24591,
+    "lat": 50.2167,
+    "lon": -66.3833,
+    "parent": "Sept-Rivières",
+    "qid": "Q141699"
+  },
+  {
+    "id": "l-assomption",
+    "title": "L'Assomption",
+    "pop": 24502,
+    "lat": 45.8333,
+    "lon": -73.4167,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q141754"
+  },
+  {
+    "id": "candiac",
+    "title": "Candiac",
+    "pop": 24097,
+    "lat": 45.3833,
+    "lon": -73.5167,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q142076"
+  },
+  {
+    "id": "saint-lambert",
+    "title": "Saint-Lambert",
+    "pop": 22789,
+    "lat": 45.5,
+    "lon": -73.5167,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q139437"
+  },
+  {
+    "id": "saint-lazare",
+    "title": "Saint-Lazare",
+    "pop": 22761,
+    "lat": 45.4,
+    "lon": -74.1333,
+    "parent": "Vaudreuil-Soulanges",
+    "qid": "Q142426"
+  },
+  {
+    "id": "joliette",
+    "title": "Joliette",
+    "pop": 21919,
+    "lat": 46.0167,
+    "lon": -73.45,
+    "parent": "Joliette",
+    "qid": "Q141760"
+  },
+  {
+    "id": "mont-royal",
+    "title": "Mont-Royal",
+    "pop": 21775,
+    "lat": 45.5161,
+    "lon": -73.6431,
+    "parent": "agglomération de Montréal",
+    "qid": "Q139088"
+  },
+  {
+    "id": "varennes",
+    "title": "Varennes",
+    "pop": 21433,
+    "lat": 45.6825,
+    "lon": -73.4408,
+    "parent": "Marguerite-D'Youville",
+    "qid": "Q142014"
+  },
+  {
+    "id": "sainte-marthe-sur-le-lac",
+    "title": "Sainte-Marthe-sur-le-Lac",
+    "pop": 21250,
+    "lat": 45.5333,
+    "lon": -73.9333,
+    "parent": "Deux-Montagnes",
+    "qid": "Q142436"
+  },
+  {
+    "id": "baie-comeau",
+    "title": "Baie-Comeau",
+    "pop": 20687,
+    "lat": 49.2167,
+    "lon": -68.15,
+    "parent": "Manicouagan",
+    "qid": "Q139654"
+  },
+  {
+    "id": "saint-augustin-de-desmaures",
+    "title": "Saint-Augustin-de-Desmaures",
+    "pop": 20590,
+    "lat": 46.743,
+    "lon": -71.4595,
+    "parent": "comté de Portneuf",
+    "qid": "Q142102"
+  },
+  {
+    "id": "riviere-du-loup",
+    "title": "Rivière-du-Loup",
+    "pop": 20472,
+    "lat": 47.8333,
+    "lon": -69.5333,
+    "parent": "Rivière-du-Loup",
+    "qid": "Q142024"
+  },
+  {
+    "id": "westmount",
+    "title": "Westmount",
+    "pop": 20093,
+    "lat": 45.4814,
+    "lon": -73.6006,
+    "parent": "Québec",
+    "qid": "Q139497"
+  },
+  {
+    "id": "dorval",
+    "title": "Dorval",
+    "pop": 19993,
+    "lat": 45.45,
+    "lon": -73.75,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q141963"
+  },
+  {
+    "id": "kirkland",
+    "title": "Kirkland",
+    "pop": 19564,
+    "lat": 45.45,
+    "lon": -73.8667,
+    "parent": "agglomération de Montréal",
+    "qid": "Q142117"
+  },
+  {
+    "id": "mont-saint-hilaire",
+    "title": "Mont-Saint-Hilaire",
+    "pop": 19302,
+    "lat": 45.5622,
+    "lon": -73.1917,
+    "parent": "La Vallée-du-Richelieu",
+    "qid": "Q139406"
+  },
+  {
+    "id": "beaconsfield",
+    "title": "Beaconsfield",
+    "pop": 19290,
+    "lat": 45.4333,
+    "lon": -73.8667,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q142035"
+  },
+  {
+    "id": "sainte-sophie",
+    "title": "Sainte-Sophie",
+    "pop": 18890,
+    "lat": 45.8167,
+    "lon": -73.9,
+    "parent": "La Rivière-du-Nord",
+    "qid": "Q684201"
+  },
+  {
+    "id": "saint-colomban",
+    "title": "Saint-Colomban",
+    "pop": 18446,
+    "lat": 45.7333,
+    "lon": -74.1333,
+    "parent": "La Rivière-du-Nord",
+    "qid": "Q141584"
+  },
+  {
+    "id": "deux-montagnes",
+    "title": "Deux-Montagnes",
+    "pop": 18347,
+    "lat": 45.5333,
+    "lon": -73.8833,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q141943"
+  },
+  {
+    "id": "sainte-catherine",
+    "title": "Sainte-Catherine",
+    "pop": 17579,
+    "lat": 45.404,
+    "lon": -73.5704,
+    "parent": "Roussillon",
+    "qid": "Q142190"
+  },
+  {
+    "id": "l-ancienne-lorette",
+    "title": "L'Ancienne-Lorette",
+    "pop": 17406,
+    "lat": 46.7986,
+    "lon": -71.3625,
+    "parent": "Laurentien",
+    "qid": "Q142218"
+  },
+  {
+    "id": "saint-basile-le-grand",
+    "title": "Saint-Basile-le-Grand",
+    "pop": 17302,
+    "lat": 45.5333,
+    "lon": -73.2833,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q142170"
+  },
+  {
+    "id": "cowansville",
+    "title": "Cowansville",
+    "pop": 16434,
+    "lat": 45.2,
+    "lon": -72.75,
+    "parent": "Brome-Missisquoi",
+    "qid": "Q142107"
+  },
+  {
+    "id": "saint-charles-borromee",
+    "title": "Saint-Charles-Borromée",
+    "pop": 16178,
+    "lat": 46.05,
+    "lon": -73.4667,
+    "parent": "Joliette",
+    "qid": "Q2642428"
+  },
+  {
+    "id": "sainte-anne-des-plaines",
+    "title": "Sainte-Anne-des-Plaines",
+    "pop": 15887,
+    "lat": 45.7667,
+    "lon": -73.8167,
+    "parent": "Thérèse-De Blainville",
+    "qid": "Q141492"
+  },
+  {
+    "id": "lavaltrie",
+    "title": "Lavaltrie",
+    "pop": 15807,
+    "lat": 45.8844,
+    "lon": -73.2769,
+    "parent": "D'Autray",
+    "qid": "Q141403"
+  },
+  {
+    "id": "mercier",
+    "title": "Mercier",
+    "pop": 15371,
+    "lat": 45.3167,
+    "lon": -73.75,
+    "parent": "Roussillon",
+    "qid": "Q142192"
+  },
+  {
+    "id": "gaspe",
+    "title": "Gaspé",
+    "pop": 15137,
+    "lat": 48.831,
+    "lon": -64.4844,
+    "parent": "La Côte-de-Gaspé",
+    "qid": "Q141903"
+  },
+  {
+    "id": "pincourt",
+    "title": "Pincourt",
+    "pop": 15095,
+    "lat": 45.3833,
+    "lon": -73.9833,
+    "parent": "Vaudreuil-Soulanges",
+    "qid": "Q141551"
+  },
+  {
+    "id": "lachute",
+    "title": "Lachute",
+    "pop": 14941,
+    "lat": 45.65,
+    "lon": -74.3333,
+    "parent": "Argenteuil",
+    "qid": "Q142250"
+  },
+  {
+    "id": "sainte-adele",
+    "title": "Sainte-Adèle",
+    "pop": 14763,
+    "lat": 45.95,
+    "lon": -74.1333,
+    "parent": "Les Pays-d'en-Haut",
+    "qid": "Q142560"
+  },
+  {
+    "id": "beauharnois",
+    "title": "Beauharnois",
+    "pop": 14745,
+    "lat": 45.3167,
+    "lon": -73.8667,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q139109"
+  },
+  {
+    "id": "mont-laurier",
+    "title": "Mont-Laurier",
+    "pop": 14521,
+    "lat": 46.55,
+    "lon": -75.5,
+    "parent": "Antoine-Labelle",
+    "qid": "Q142058"
+  },
+  {
+    "id": "becancour",
+    "title": "Bécancour",
+    "pop": 14438,
+    "lat": 46.3333,
+    "lon": -72.4333,
+    "parent": "Bécancour",
+    "qid": "Q141542"
+  },
+  {
+    "id": "matane",
+    "title": "Matane",
+    "pop": 14316,
+    "lat": 48.8433,
+    "lon": -67.5306,
+    "parent": "La Matanie",
+    "qid": "Q142029"
+  },
+  {
+    "id": "rosemere",
+    "title": "Rosemère",
+    "pop": 14138,
+    "lat": 45.6333,
+    "lon": -73.8,
+    "parent": "Thérèse-De Blainville",
+    "qid": "Q142196"
+  },
+  {
+    "id": "val-des-monts",
+    "title": "Val-des-Monts",
+    "pop": 14037,
+    "lat": 45.665,
+    "lon": -75.7342,
+    "parent": "Les Collines-de-l'Outaouais",
+    "qid": "Q3553385"
+  },
+  {
+    "id": "prevost",
+    "title": "Prévost",
+    "pop": 13957,
+    "lat": 45.8667,
+    "lon": -74.0833,
+    "parent": "La Rivière-du-Nord",
+    "qid": "Q141385"
+  },
+  {
+    "id": "amos",
+    "title": "Amos",
+    "pop": 13849,
+    "lat": 48.5647,
+    "lon": -78.1125,
+    "parent": "Abitibi",
+    "qid": "Q132681711"
+  },
+  {
+    "id": "saint-amable",
+    "title": "Saint-Amable",
+    "pop": 13796,
+    "lat": 45.65,
+    "lon": -73.3,
+    "parent": "Marguerite-D'Youville",
+    "qid": "Q3461735"
+  },
+  {
+    "id": "dolbeau-mistassini",
+    "title": "Dolbeau-Mistassini",
+    "pop": 13717,
+    "lat": 48.8833,
+    "lon": -72.2333,
+    "parent": "Maria-Chapdelaine",
+    "qid": "Q141393"
+  },
+  {
+    "id": "sainte-marie",
+    "title": "Sainte-Marie",
+    "pop": 13374,
+    "lat": 46.45,
+    "lon": -71.0333,
+    "parent": "La Nouvelle-Beauce",
+    "qid": "Q141652"
+  },
+  {
+    "id": "les-iles-de-la-madeleine",
+    "title": "Les Îles-de-la-Madeleine",
+    "pop": 12428,
+    "lat": 47.3833,
+    "lon": -61.8667,
+    "parent": "communauté maritime des Îles-de-la-Madeleine",
+    "qid": "Q951911"
+  },
+  {
+    "id": "carignan",
+    "title": "Carignan",
+    "pop": 12260,
+    "lat": 45.4656,
+    "lon": -73.3303,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q142391"
+  },
+  {
+    "id": "rawdon",
+    "title": "Rawdon",
+    "pop": 12234,
+    "lat": 46.0422,
+    "lon": -73.7072,
+    "parent": "Matawinie",
+    "qid": "Q3420451"
+  },
+  {
+    "id": "cantley",
+    "title": "Cantley",
+    "pop": 12001,
+    "lat": 45.5667,
+    "lon": -75.7833,
+    "parent": "Les Collines-de-l'Outaouais",
+    "qid": "Q2936630"
+  },
+  {
+    "id": "sainte-julienne",
+    "title": "Sainte-Julienne",
+    "pop": 11993,
+    "lat": 45.9667,
+    "lon": -73.7167,
+    "parent": "Montcalm",
+    "qid": "Q3464313"
+  },
+  {
+    "id": "saint-sauveur",
+    "title": "Saint-Sauveur",
+    "pop": 11939,
+    "lat": 45.9,
+    "lon": -74.1667,
+    "parent": "Les Pays-d'en-Haut",
+    "qid": "Q143360"
+  },
+  {
+    "id": "bromont",
+    "title": "Bromont",
+    "pop": 11834,
+    "lat": 45.3167,
+    "lon": -72.65,
+    "parent": "Brome-Missisquoi",
+    "qid": "Q141983"
+  },
+  {
+    "id": "marieville",
+    "title": "Marieville",
+    "pop": 11778,
+    "lat": 45.4333,
+    "lon": -73.1667,
+    "parent": "Rouville",
+    "qid": "Q141420"
+  },
+  {
+    "id": "sainte-agathe-des-monts",
+    "title": "Sainte-Agathe-des-Monts",
+    "pop": 11726,
+    "lat": 46.05,
+    "lon": -74.2833,
+    "parent": "Les Laurentides",
+    "qid": "Q141738"
+  },
+  {
+    "id": "notre-dame-de-l-ile-perrot",
+    "title": "Notre-Dame-de-l'Île-Perrot",
+    "pop": 11699,
+    "lat": 45.35,
+    "lon": -73.9025,
+    "parent": "Vaudreuil-Soulanges",
+    "qid": "Q141389"
+  },
+  {
+    "id": "l-ile-perrot",
+    "title": "L'Île-Perrot",
+    "pop": 11678,
+    "lat": 45.3833,
+    "lon": -73.95,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q141590"
+  },
+  {
+    "id": "saint-hippolyte",
+    "title": "Saint-Hippolyte",
+    "pop": 11650,
+    "lat": 45.9333,
+    "lon": -74.0167,
+    "parent": "La Rivière-du-Nord",
+    "qid": "Q3462419"
+  },
+  {
+    "id": "mont-tremblant",
+    "title": "Mont-Tremblant",
+    "pop": 11621,
+    "lat": 46.1167,
+    "lon": -74.6,
+    "parent": "agglomération de Mont-Tremblant",
+    "qid": "Q142082"
+  },
+  {
+    "id": "saint-raymond",
+    "title": "Saint-Raymond",
+    "pop": 11547,
+    "lat": 46.8914,
+    "lon": -71.8325,
+    "parent": "Portneuf",
+    "qid": "Q142097"
+  },
+  {
+    "id": "la-tuque",
+    "title": "La Tuque",
+    "pop": 11307,
+    "lat": 47.4333,
+    "lon": -72.7833,
+    "parent": "agglomération de La Tuque",
+    "qid": "Q141769"
+  },
+  {
+    "id": "vanier",
+    "title": "Vanier",
+    "pop": 11174,
+    "lat": 46.8204,
+    "lon": -71.2665,
+    "parent": "Les Rivières",
+    "qid": "Q3554588"
+  },
+  {
+    "id": "montmagny",
+    "title": "Montmagny",
+    "pop": 10999,
+    "lat": 46.9833,
+    "lon": -70.55,
+    "parent": "Montmagny",
+    "qid": "Q141946"
+  },
+  {
+    "id": "pont-rouge",
+    "title": "Pont-Rouge",
+    "pop": 10993,
+    "lat": 46.75,
+    "lon": -71.7,
+    "parent": "Portneuf",
+    "qid": "Q142313"
+  },
+  {
+    "id": "farnham",
+    "title": "Farnham",
+    "pop": 10848,
+    "lat": 45.2836,
+    "lon": -72.9767,
+    "parent": "Brome-Missisquoi",
+    "qid": "Q141743"
+  },
+  {
+    "id": "bois-des-filion",
+    "title": "Bois-des-Filion",
+    "pop": 10602,
+    "lat": 45.6706,
+    "lon": -73.7629,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q139019"
+  },
+  {
+    "id": "saint-zotique",
+    "title": "Saint-Zotique",
+    "pop": 10245,
+    "lat": 45.25,
+    "lon": -74.25,
+    "parent": "Vaudreuil-Soulanges",
+    "qid": "Q3463534"
+  },
+  {
+    "id": "saint-felicien",
+    "title": "Saint-Félicien",
+    "pop": 10224,
+    "lat": 48.65,
+    "lon": -72.45,
+    "parent": "Le Domaine-du-Roy",
+    "qid": "Q141511"
+  },
+  {
+    "id": "contrecur",
+    "title": "Contrecœur",
+    "pop": 10194,
+    "lat": 45.85,
+    "lon": -73.2333,
+    "parent": "Communauté métropolitaine de Montréal",
+    "qid": "Q141547"
+  }
+]

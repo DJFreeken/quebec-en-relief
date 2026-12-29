@@ -1,0 +1,616 @@
+{
+  "title": "Mont-Royal & Centre-ville",
+  "lat": 45.5048,
+  "lon": -73.5772,
+  "halfKm": 5.0,
+  "duration": 97.5,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "liveOverlayStart": 90.9,
+  "fadeOutSec": 1.8,
+  "timelineYears": [
+    2014,
+    2019,
+    2024,
+    2026
+  ],
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/wayback_2014.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 27.3,
+      "file": "layers/historical/wayback_2019.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 56.4,
+      "file": "layers/historical/opentopo_2024.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 90.9,
+      "file": "layers/historical/esri_modern_topo.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "yearKeys": [
+    [
+      0,
+      2014
+    ],
+    [
+      29.1,
+      2019
+    ],
+    [
+      58.2,
+      2024
+    ],
+    [
+      90.9,
+      2026
+    ],
+    [
+      97.5,
+      2026
+    ]
+  ],
+  "historicalEvents": [
+    {
+      "year": "1821:",
+      "caption": "Université McGill fondée au pied du mont.",
+      "xKm": 0.0,
+      "zKm": -0.0,
+      "panelYawDeg": -24,
+      "isAreaWide": false,
+      "tStart": 8.5,
+      "tEnd": 12.32,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1876:",
+      "caption": "Parc du Mont-Royal inauguré sur la montagne.",
+      "xKm": -0.8,
+      "zKm": -0.27,
+      "panelYawDeg": 28,
+      "isAreaWide": false,
+      "tStart": 19.1,
+      "tEnd": 22.92,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1906:",
+      "caption": "Chalet et belvédère Kondiaronk ouverts.",
+      "xKm": -0.8,
+      "zKm": 0.12,
+      "panelYawDeg": -42,
+      "isAreaWide": false,
+      "tStart": 29.7,
+      "tEnd": 33.52,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1943:",
+      "caption": "Gare Centrale mise en service au centre-ville.",
+      "xKm": 0.81,
+      "zKm": 0.57,
+      "panelYawDeg": 32,
+      "isAreaWide": false,
+      "tStart": 40.3,
+      "tEnd": 44.12,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1962:",
+      "caption": "Place Ville Marie transforme la silhouette urbaine.",
+      "xKm": 0.66,
+      "zKm": 0.35,
+      "panelYawDeg": -18,
+      "isAreaWide": false,
+      "tStart": 50.9,
+      "tEnd": 54.72,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1967:",
+      "caption": "Oratoire Saint-Joseph achevé sur le flanc ouest.",
+      "xKm": -3.08,
+      "zKm": 1.42,
+      "panelYawDeg": 54,
+      "isAreaWide": false,
+      "tStart": 61.5,
+      "tEnd": 65.32,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2009:",
+      "caption": "Quartier des spectacles inauguré à l'est.",
+      "xKm": 0.8,
+      "zKm": -0.38,
+      "panelYawDeg": -30,
+      "isAreaWide": false,
+      "tStart": 72.1,
+      "tEnd": 75.92,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2023:",
+      "caption": "REM arrive à la Gare Centrale.",
+      "xKm": 0.91,
+      "zKm": 0.62,
+      "panelYawDeg": 22,
+      "isAreaWide": false,
+      "tStart": 82.7,
+      "tEnd": 86.52,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1821:",
+      "caption": "Université McGill fondée au pied du mont.",
+      "xKm": 0.0,
+      "zKm": -0.0,
+      "era": "2014"
+    },
+    {
+      "year": "1874:",
+      "caption": "Parc La Fontaine aménagé sur le Plateau.",
+      "xKm": 0.58,
+      "zKm": -2.47,
+      "era": "2014"
+    },
+    {
+      "year": "1876:",
+      "caption": "Parc du Mont-Royal inauguré sur la montagne.",
+      "xKm": -0.8,
+      "zKm": -0.27,
+      "era": "2014"
+    },
+    {
+      "year": "1906:",
+      "caption": "Belvédère Kondiaronk surplombe le centre-ville.",
+      "xKm": -0.8,
+      "zKm": 0.12,
+      "era": "2019"
+    },
+    {
+      "year": "1930:",
+      "caption": "Pont Jacques-Cartier relie la Rive-Sud.",
+      "xKm": 2.75,
+      "zKm": -1.8,
+      "era": "2019"
+    },
+    {
+      "year": "1933:",
+      "caption": "Marché Atwater ouvre près du canal.",
+      "xKm": 0.02,
+      "zKm": 2.82,
+      "era": "2019"
+    },
+    {
+      "year": "1943:",
+      "caption": "Pavillon Roger-Gaudry inauguré à l'UdeM.",
+      "xKm": -2.96,
+      "zKm": 0.22,
+      "era": "2019"
+    },
+    {
+      "year": "1943:",
+      "caption": "Gare Centrale mise en service au centre-ville.",
+      "xKm": 0.81,
+      "zKm": 0.57,
+      "era": "2019"
+    },
+    {
+      "year": "1962:",
+      "caption": "Place Ville Marie transforme la silhouette urbaine.",
+      "xKm": 0.66,
+      "zKm": 0.35,
+      "era": "2024"
+    },
+    {
+      "year": "1963:",
+      "caption": "Place des Arts ouvre ses premières salles.",
+      "xKm": 0.8,
+      "zKm": -0.38,
+      "era": "2024"
+    },
+    {
+      "year": "1967:",
+      "caption": "Oratoire Saint-Joseph achevé sur le flanc ouest.",
+      "xKm": -3.08,
+      "zKm": 1.42,
+      "era": "2024"
+    },
+    {
+      "year": "2002:",
+      "caption": "Canal de Lachine rouvert à la navigation.",
+      "xKm": 0.87,
+      "zKm": 2.37,
+      "era": "2026"
+    },
+    {
+      "year": "2009:",
+      "caption": "Place des Festivals inaugurée au centre-ville.",
+      "xKm": 0.66,
+      "zKm": -0.31,
+      "era": "2026"
+    },
+    {
+      "year": "2023:",
+      "caption": "REM arrive à la Gare Centrale.",
+      "xKm": 0.91,
+      "zKm": 0.62,
+      "era": "2026"
+    }
+  ],
+  "camShots": [],
+  "flightPath": [
+    {
+      "t": 0.0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 26.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    },
+    {
+      "t": 2.8,
+      "elevDeg": 52,
+      "azimDeg": 0,
+      "dist": 16.0,
+      "lxKm": 0,
+      "ly": 0.08,
+      "lzKm": 0,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 7.1,
+      "elevDeg": 42,
+      "azimDeg": -36,
+      "dist": 14.4,
+      "lxKm": 0.0,
+      "ly": 0.12,
+      "lzKm": -0.0,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 10.4,
+      "elevDeg": 34,
+      "azimDeg": -24,
+      "dist": 12.6,
+      "lxKm": 0.0,
+      "ly": 0.14,
+      "lzKm": -0.0,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 13.4,
+      "elevDeg": 44,
+      "azimDeg": -14,
+      "dist": 14.6,
+      "lxKm": 0.0,
+      "ly": 0.1,
+      "lzKm": -0.0,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 17.7,
+      "elevDeg": 52,
+      "azimDeg": 16,
+      "dist": 14.4,
+      "lxKm": -0.68,
+      "ly": 0.12,
+      "lzKm": -0.23,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 21.0,
+      "elevDeg": 44,
+      "azimDeg": 28,
+      "dist": 12.6,
+      "lxKm": -0.8,
+      "ly": 0.14,
+      "lzKm": -0.27,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 24.0,
+      "elevDeg": 54,
+      "azimDeg": 38,
+      "dist": 14.6,
+      "lxKm": -0.62,
+      "ly": 0.1,
+      "lzKm": -0.21,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 26.1,
+      "elevDeg": 76,
+      "azimDeg": 11.8,
+      "dist": 21.2,
+      "lxKm": -0.28,
+      "ly": 0.06,
+      "lzKm": 0.04,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 28.3,
+      "elevDeg": 42,
+      "azimDeg": -54,
+      "dist": 14.4,
+      "lxKm": -0.68,
+      "ly": 0.12,
+      "lzKm": 0.1,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 31.6,
+      "elevDeg": 34,
+      "azimDeg": -42,
+      "dist": 12.6,
+      "lxKm": -0.8,
+      "ly": 0.14,
+      "lzKm": 0.12,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 34.6,
+      "elevDeg": 44,
+      "azimDeg": -32,
+      "dist": 14.6,
+      "lxKm": -0.62,
+      "ly": 0.1,
+      "lzKm": 0.09,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 38.9,
+      "elevDeg": 52,
+      "azimDeg": 20,
+      "dist": 14.4,
+      "lxKm": 0.69,
+      "ly": 0.12,
+      "lzKm": 0.48,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 42.2,
+      "elevDeg": 44,
+      "azimDeg": 32,
+      "dist": 12.6,
+      "lxKm": 0.81,
+      "ly": 0.14,
+      "lzKm": 0.57,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 45.2,
+      "elevDeg": 54,
+      "azimDeg": 42,
+      "dist": 14.6,
+      "lxKm": 0.63,
+      "ly": 0.1,
+      "lzKm": 0.44,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 47.3,
+      "elevDeg": 76,
+      "azimDeg": 5.0,
+      "dist": 21.2,
+      "lxKm": 0.23,
+      "ly": 0.06,
+      "lzKm": 0.12,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 49.5,
+      "elevDeg": 42,
+      "azimDeg": -30,
+      "dist": 14.4,
+      "lxKm": 0.56,
+      "ly": 0.12,
+      "lzKm": 0.3,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 52.8,
+      "elevDeg": 34,
+      "azimDeg": -18,
+      "dist": 12.6,
+      "lxKm": 0.66,
+      "ly": 0.14,
+      "lzKm": 0.35,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 55.8,
+      "elevDeg": 44,
+      "azimDeg": -8,
+      "dist": 14.6,
+      "lxKm": 0.51,
+      "ly": 0.1,
+      "lzKm": 0.27,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 60.1,
+      "elevDeg": 52,
+      "azimDeg": 42,
+      "dist": 14.4,
+      "lxKm": -2.62,
+      "ly": 0.12,
+      "lzKm": 1.21,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 63.4,
+      "elevDeg": 44,
+      "azimDeg": 54,
+      "dist": 12.6,
+      "lxKm": -3.08,
+      "ly": 0.14,
+      "lzKm": 1.42,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 66.4,
+      "elevDeg": 54,
+      "azimDeg": 64,
+      "dist": 14.6,
+      "lxKm": -2.4,
+      "ly": 0.1,
+      "lzKm": 1.11,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 68.5,
+      "elevDeg": 76,
+      "azimDeg": 8.4,
+      "dist": 21.2,
+      "lxKm": 0.28,
+      "ly": 0.06,
+      "lzKm": -0.13,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 70.7,
+      "elevDeg": 42,
+      "azimDeg": -42,
+      "dist": 14.4,
+      "lxKm": 0.68,
+      "ly": 0.12,
+      "lzKm": -0.32,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 74.0,
+      "elevDeg": 34,
+      "azimDeg": -30,
+      "dist": 12.6,
+      "lxKm": 0.8,
+      "ly": 0.14,
+      "lzKm": -0.38,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 77.0,
+      "elevDeg": 44,
+      "azimDeg": -20,
+      "dist": 14.6,
+      "lxKm": 0.62,
+      "ly": 0.1,
+      "lzKm": -0.3,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 81.3,
+      "elevDeg": 52,
+      "azimDeg": 10,
+      "dist": 14.4,
+      "lxKm": 0.77,
+      "ly": 0.12,
+      "lzKm": 0.53,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 84.6,
+      "elevDeg": 44,
+      "azimDeg": 22,
+      "dist": 12.6,
+      "lxKm": 0.91,
+      "ly": 0.14,
+      "lzKm": 0.62,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 87.6,
+      "elevDeg": 54,
+      "azimDeg": 32,
+      "dist": 14.6,
+      "lxKm": 0.71,
+      "ly": 0.1,
+      "lzKm": 0.48,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 91.0,
+      "elevDeg": 60,
+      "azimDeg": 4,
+      "dist": 22.0,
+      "lxKm": 0,
+      "ly": 0.04,
+      "lzKm": 0,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 94.6,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.0,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": false
+    },
+    {
+      "t": 97.5,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    }
+  ]
+}

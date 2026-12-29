@@ -1,0 +1,466 @@
+{
+  "title": "Grenville & Long-Sault",
+  "lat": 45.63,
+  "lon": -74.605,
+  "halfKm": 7.5,
+  "duration": 76.3,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "liveOverlayStart": 69.7,
+  "fadeOutSec": 1.8,
+  "timelineYears": [
+    2014,
+    2019,
+    2024,
+    2026
+  ],
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/wayback_2014.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 20.9,
+      "file": "layers/historical/wayback_2019.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 43.2,
+      "file": "layers/historical/opentopo_2024.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 69.7,
+      "file": "layers/historical/esri_modern_topo.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "yearKeys": [
+    [
+      0,
+      2014
+    ],
+    [
+      22.7,
+      2019
+    ],
+    [
+      45.0,
+      2024
+    ],
+    [
+      69.7,
+      2026
+    ],
+    [
+      76.3,
+      2026
+    ]
+  ],
+  "historicalEvents": [
+    {
+      "year": "1833:",
+      "caption": "Canal de Grenville contourne les rapides du Long-Sault.",
+      "xKm": 0.16,
+      "zKm": 0.06,
+      "panelYawDeg": -30,
+      "isAreaWide": false,
+      "tStart": 8.5,
+      "tEnd": 12.32,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1929:",
+      "caption": "Canal reconnu événement historique national.",
+      "xKm": 0.7,
+      "zKm": 0.17,
+      "panelYawDeg": 24,
+      "isAreaWide": false,
+      "tStart": 19.1,
+      "tEnd": 22.92,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1931:",
+      "caption": "Ancien pont Perley relie Grenville à Hawkesbury.",
+      "xKm": 0.02,
+      "zKm": 0.58,
+      "panelYawDeg": -24,
+      "isAreaWide": false,
+      "tStart": 29.7,
+      "tEnd": 33.52,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1999:",
+      "caption": "Pont du Long-Sault inauguré sur les Outaouais.",
+      "xKm": -0.04,
+      "zKm": 0.95,
+      "panelYawDeg": 32,
+      "isAreaWide": false,
+      "tStart": 40.3,
+      "tEnd": 44.12,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "Nord:",
+      "caption": "Escarpement des Laurentides domine Grenville.",
+      "xKm": -1.32,
+      "zKm": -3.56,
+      "panelYawDeg": -18,
+      "isAreaWide": false,
+      "tStart": 50.9,
+      "tEnd": 54.72,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2024:",
+      "caption": "Canal de Grenville réhabilité et rouvert.",
+      "xKm": -0.19,
+      "zKm": -0.09,
+      "panelYawDeg": 22,
+      "isAreaWide": false,
+      "tStart": 61.5,
+      "tEnd": 65.32,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1833:",
+      "caption": "Canal de Grenville achevé par le génie royal.",
+      "xKm": 0.16,
+      "zKm": 0.06,
+      "era": "2014"
+    },
+    {
+      "year": "1929:",
+      "caption": "Reconnaissance historique du canal de Grenville.",
+      "xKm": 0.7,
+      "zKm": 0.17,
+      "era": "2014"
+    },
+    {
+      "year": "1999:",
+      "caption": "Pont du Long-Sault relie Québec et Ontario.",
+      "xKm": -0.04,
+      "zKm": 0.95,
+      "era": "2019"
+    },
+    {
+      "year": "Rive:",
+      "caption": "Hawkesbury s'étend sur la rive ontarienne.",
+      "xKm": -0.7,
+      "zKm": 2.28,
+      "era": "2019"
+    },
+    {
+      "year": "Île:",
+      "caption": "Île du Chenail face aux anciens rapides.",
+      "xKm": -0.74,
+      "zKm": 1.47,
+      "era": "2024"
+    },
+    {
+      "year": "Nord:",
+      "caption": "Contreforts laurentiens au nord de Grenville.",
+      "xKm": -1.32,
+      "zKm": -3.56,
+      "era": "2024"
+    },
+    {
+      "year": "2024:",
+      "caption": "Canal de Grenville mis en valeur au village.",
+      "xKm": -0.19,
+      "zKm": -0.09,
+      "era": "2026"
+    }
+  ],
+  "camShots": [],
+  "flightPath": [
+    {
+      "t": 0.0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 26.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    },
+    {
+      "t": 2.8,
+      "elevDeg": 52,
+      "azimDeg": 0,
+      "dist": 16.0,
+      "lxKm": 0,
+      "ly": 0.08,
+      "lzKm": 0,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 7.1,
+      "elevDeg": 42,
+      "azimDeg": -42,
+      "dist": 14.4,
+      "lxKm": 0.14,
+      "ly": 0.12,
+      "lzKm": 0.05,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 10.4,
+      "elevDeg": 34,
+      "azimDeg": -30,
+      "dist": 12.6,
+      "lxKm": 0.16,
+      "ly": 0.14,
+      "lzKm": 0.06,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 13.4,
+      "elevDeg": 44,
+      "azimDeg": -20,
+      "dist": 14.6,
+      "lxKm": 0.12,
+      "ly": 0.1,
+      "lzKm": 0.05,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 17.7,
+      "elevDeg": 52,
+      "azimDeg": 12,
+      "dist": 14.4,
+      "lxKm": 0.59,
+      "ly": 0.12,
+      "lzKm": 0.14,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 21.0,
+      "elevDeg": 44,
+      "azimDeg": 24,
+      "dist": 12.6,
+      "lxKm": 0.7,
+      "ly": 0.14,
+      "lzKm": 0.17,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 24.0,
+      "elevDeg": 54,
+      "azimDeg": 34,
+      "dist": 14.6,
+      "lxKm": 0.55,
+      "ly": 0.1,
+      "lzKm": 0.13,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 26.1,
+      "elevDeg": 76,
+      "azimDeg": 6.7,
+      "dist": 21.2,
+      "lxKm": 0.01,
+      "ly": 0.06,
+      "lzKm": 0.2,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 28.3,
+      "elevDeg": 42,
+      "azimDeg": -36,
+      "dist": 14.4,
+      "lxKm": 0.02,
+      "ly": 0.12,
+      "lzKm": 0.49,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 31.6,
+      "elevDeg": 34,
+      "azimDeg": -24,
+      "dist": 12.6,
+      "lxKm": 0.02,
+      "ly": 0.14,
+      "lzKm": 0.58,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 34.6,
+      "elevDeg": 44,
+      "azimDeg": -14,
+      "dist": 14.6,
+      "lxKm": 0.02,
+      "ly": 0.1,
+      "lzKm": 0.45,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 38.9,
+      "elevDeg": 52,
+      "azimDeg": 20,
+      "dist": 14.4,
+      "lxKm": -0.03,
+      "ly": 0.12,
+      "lzKm": 0.81,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 42.2,
+      "elevDeg": 44,
+      "azimDeg": 32,
+      "dist": 12.6,
+      "lxKm": -0.04,
+      "ly": 0.14,
+      "lzKm": 0.95,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 45.2,
+      "elevDeg": 54,
+      "azimDeg": 42,
+      "dist": 14.6,
+      "lxKm": -0.03,
+      "ly": 0.1,
+      "lzKm": 0.74,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 47.3,
+      "elevDeg": 76,
+      "azimDeg": 5.0,
+      "dist": 21.2,
+      "lxKm": -0.46,
+      "ly": 0.06,
+      "lzKm": -1.25,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 49.5,
+      "elevDeg": 42,
+      "azimDeg": -30,
+      "dist": 14.4,
+      "lxKm": -1.12,
+      "ly": 0.12,
+      "lzKm": -3.03,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 52.8,
+      "elevDeg": 34,
+      "azimDeg": -18,
+      "dist": 12.6,
+      "lxKm": -1.32,
+      "ly": 0.14,
+      "lzKm": -3.56,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 55.8,
+      "elevDeg": 44,
+      "azimDeg": -8,
+      "dist": 14.6,
+      "lxKm": -1.03,
+      "ly": 0.1,
+      "lzKm": -2.78,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 60.1,
+      "elevDeg": 52,
+      "azimDeg": 10,
+      "dist": 14.4,
+      "lxKm": -0.16,
+      "ly": 0.12,
+      "lzKm": -0.08,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 63.4,
+      "elevDeg": 44,
+      "azimDeg": 22,
+      "dist": 12.6,
+      "lxKm": -0.19,
+      "ly": 0.14,
+      "lzKm": -0.09,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 66.4,
+      "elevDeg": 54,
+      "azimDeg": 32,
+      "dist": 14.6,
+      "lxKm": -0.15,
+      "ly": 0.1,
+      "lzKm": -0.07,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 69.8,
+      "elevDeg": 60,
+      "azimDeg": 4,
+      "dist": 22.0,
+      "lxKm": 0,
+      "ly": 0.04,
+      "lzKm": 0,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 73.4,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.0,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": false
+    },
+    {
+      "t": 76.3,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    }
+  ]
+}

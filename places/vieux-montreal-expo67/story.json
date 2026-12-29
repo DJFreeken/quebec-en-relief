@@ -1,0 +1,609 @@
+{
+  "title": "Vieux-Montréal & Îles",
+  "lat": 45.502,
+  "lon": -73.543,
+  "halfKm": 2.5,
+  "duration": 97.5,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "liveOverlayStart": 90.9,
+  "fadeOutSec": 1.8,
+  "timelineYears": [
+    2014,
+    2019,
+    2024,
+    2026
+  ],
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/wayback_2014.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 27.3,
+      "file": "layers/historical/wayback_2019.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 56.4,
+      "file": "layers/historical/opentopo_2024.webp",
+      "fadeDur": 1.8
+    },
+    {
+      "t": 90.9,
+      "file": "layers/historical/esri_modern_topo.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "yearKeys": [
+    [
+      0,
+      2014
+    ],
+    [
+      29.1,
+      2019
+    ],
+    [
+      58.2,
+      2024
+    ],
+    [
+      90.9,
+      2026
+    ],
+    [
+      97.5,
+      2026
+    ]
+  ],
+  "historicalEvents": [
+    {
+      "year": "1829:",
+      "caption": "Basilique Notre-Dame achevée dans le Vieux-Montréal.",
+      "xKm": -1.02,
+      "zKm": -0.28,
+      "panelYawDeg": -26,
+      "isAreaWide": false,
+      "tStart": 8.5,
+      "tEnd": 12.32,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1860:",
+      "caption": "Pont Victoria traverse le fleuve Saint-Laurent.",
+      "xKm": 0.86,
+      "zKm": 1.2,
+      "panelYawDeg": 34,
+      "isAreaWide": false,
+      "tStart": 19.1,
+      "tEnd": 22.92,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1922:",
+      "caption": "Tour de l'Horloge inaugurée au Vieux-Port.",
+      "xKm": -0.22,
+      "zKm": -1.14,
+      "panelYawDeg": -38,
+      "isAreaWide": false,
+      "tStart": 29.7,
+      "tEnd": 33.52,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1930:",
+      "caption": "Pont Jacques-Cartier enjambe l'île Sainte-Hélène.",
+      "xKm": 0.12,
+      "zKm": -2.06,
+      "panelYawDeg": 45,
+      "isAreaWide": false,
+      "tStart": 40.3,
+      "tEnd": 44.12,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1967:",
+      "caption": "Habitat 67 bâti sur la cité du Havre.",
+      "xKm": -0.06,
+      "zKm": 0.22,
+      "panelYawDeg": -20,
+      "isAreaWide": false,
+      "tStart": 50.9,
+      "tEnd": 54.72,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1967:",
+      "caption": "Biosphère érigée pour Expo 67.",
+      "xKm": 0.92,
+      "zKm": -1.35,
+      "panelYawDeg": 28,
+      "isAreaWide": false,
+      "tStart": 61.5,
+      "tEnd": 65.32,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1978:",
+      "caption": "Circuit Gilles-Villeneuve créé sur l'île Notre-Dame.",
+      "xKm": 1.58,
+      "zKm": 0.21,
+      "panelYawDeg": -44,
+      "isAreaWide": false,
+      "tStart": 72.1,
+      "tEnd": 75.92,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2019:",
+      "caption": "Nouvelle Esplanade ouverte au parc Jean-Drapeau.",
+      "xKm": 0.73,
+      "zKm": -1.2,
+      "panelYawDeg": 18,
+      "isAreaWide": false,
+      "tStart": 82.7,
+      "tEnd": 86.52,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1829:",
+      "caption": "Basilique Notre-Dame achevée place d'Armes.",
+      "xKm": -1.02,
+      "zKm": -0.28,
+      "era": "2014"
+    },
+    {
+      "year": "1847:",
+      "caption": "Marché Bonsecours ouvert face au port.",
+      "xKm": -0.66,
+      "zKm": -0.79,
+      "era": "2014"
+    },
+    {
+      "year": "1860:",
+      "caption": "Pont Victoria traverse le fleuve Saint-Laurent.",
+      "xKm": 0.86,
+      "zKm": 1.2,
+      "era": "2014"
+    },
+    {
+      "year": "1878:",
+      "caption": "Hôtel de ville érigé rue Notre-Dame.",
+      "xKm": -0.85,
+      "zKm": -0.76,
+      "era": "2014"
+    },
+    {
+      "year": "1906:",
+      "caption": "Silo n° 5 domine le bassin Windmill.",
+      "xKm": -0.65,
+      "zKm": 0.43,
+      "era": "2019"
+    },
+    {
+      "year": "1922:",
+      "caption": "Tour de l'Horloge inaugurée au Vieux-Port.",
+      "xKm": -0.22,
+      "zKm": -1.14,
+      "era": "2019"
+    },
+    {
+      "year": "1930:",
+      "caption": "Pont Jacques-Cartier enjambe l'île Sainte-Hélène.",
+      "xKm": 0.12,
+      "zKm": -2.06,
+      "era": "2019"
+    },
+    {
+      "year": "1967:",
+      "caption": "Habitat 67 bâti sur la cité du Havre.",
+      "xKm": -0.06,
+      "zKm": 0.22,
+      "era": "2024"
+    },
+    {
+      "year": "1967:",
+      "caption": "Biosphère érigée sur l'île Sainte-Hélène.",
+      "xKm": 0.92,
+      "zKm": -1.35,
+      "era": "2024"
+    },
+    {
+      "year": "1967:",
+      "caption": "Île Notre-Dame aménagée pour Expo 67.",
+      "xKm": 1.34,
+      "zKm": -0.17,
+      "era": "2024"
+    },
+    {
+      "year": "1978:",
+      "caption": "Circuit Gilles-Villeneuve créé pour la F1.",
+      "xKm": 1.58,
+      "zKm": 0.21,
+      "era": "2026"
+    },
+    {
+      "year": "1992:",
+      "caption": "Musée Pointe-à-Callière inauguré sur le berceau.",
+      "xKm": -0.87,
+      "zKm": -0.09,
+      "era": "2026"
+    },
+    {
+      "year": "2019:",
+      "caption": "Esplanade du parc Jean-Drapeau rénovée.",
+      "xKm": 0.73,
+      "zKm": -1.2,
+      "era": "2026"
+    }
+  ],
+  "camShots": [],
+  "flightPath": [
+    {
+      "t": 0.0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 26.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    },
+    {
+      "t": 2.8,
+      "elevDeg": 52,
+      "azimDeg": 0,
+      "dist": 16.0,
+      "lxKm": 0,
+      "ly": 0.08,
+      "lzKm": 0,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 7.1,
+      "elevDeg": 42,
+      "azimDeg": -38,
+      "dist": 14.4,
+      "lxKm": -0.87,
+      "ly": 0.12,
+      "lzKm": -0.24,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 10.4,
+      "elevDeg": 34,
+      "azimDeg": -26,
+      "dist": 12.6,
+      "lxKm": -1.02,
+      "ly": 0.14,
+      "lzKm": -0.28,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 13.4,
+      "elevDeg": 44,
+      "azimDeg": -16,
+      "dist": 14.6,
+      "lxKm": -0.8,
+      "ly": 0.1,
+      "lzKm": -0.22,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 17.7,
+      "elevDeg": 52,
+      "azimDeg": 22,
+      "dist": 14.4,
+      "lxKm": 0.73,
+      "ly": 0.12,
+      "lzKm": 1.02,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 21.0,
+      "elevDeg": 44,
+      "azimDeg": 34,
+      "dist": 12.6,
+      "lxKm": 0.86,
+      "ly": 0.14,
+      "lzKm": 1.2,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 24.0,
+      "elevDeg": 54,
+      "azimDeg": 44,
+      "dist": 14.6,
+      "lxKm": 0.67,
+      "ly": 0.1,
+      "lzKm": 0.94,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 26.1,
+      "elevDeg": 76,
+      "azimDeg": 10.6,
+      "dist": 21.2,
+      "lxKm": -0.08,
+      "ly": 0.06,
+      "lzKm": -0.4,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 28.3,
+      "elevDeg": 42,
+      "azimDeg": -50,
+      "dist": 14.4,
+      "lxKm": -0.19,
+      "ly": 0.12,
+      "lzKm": -0.97,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 31.6,
+      "elevDeg": 34,
+      "azimDeg": -38,
+      "dist": 12.6,
+      "lxKm": -0.22,
+      "ly": 0.14,
+      "lzKm": -1.14,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 34.6,
+      "elevDeg": 44,
+      "azimDeg": -28,
+      "dist": 14.6,
+      "lxKm": -0.17,
+      "ly": 0.1,
+      "lzKm": -0.89,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 38.9,
+      "elevDeg": 52,
+      "azimDeg": 33,
+      "dist": 14.4,
+      "lxKm": 0.1,
+      "ly": 0.12,
+      "lzKm": -1.75,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 42.2,
+      "elevDeg": 44,
+      "azimDeg": 45,
+      "dist": 12.6,
+      "lxKm": 0.12,
+      "ly": 0.14,
+      "lzKm": -2.06,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 45.2,
+      "elevDeg": 54,
+      "azimDeg": 55,
+      "dist": 14.6,
+      "lxKm": 0.09,
+      "ly": 0.1,
+      "lzKm": -1.61,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 47.3,
+      "elevDeg": 76,
+      "azimDeg": 5.6,
+      "dist": 21.2,
+      "lxKm": -0.02,
+      "ly": 0.06,
+      "lzKm": 0.08,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 49.5,
+      "elevDeg": 42,
+      "azimDeg": -32,
+      "dist": 14.4,
+      "lxKm": -0.05,
+      "ly": 0.12,
+      "lzKm": 0.19,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 52.8,
+      "elevDeg": 34,
+      "azimDeg": -20,
+      "dist": 12.6,
+      "lxKm": -0.06,
+      "ly": 0.14,
+      "lzKm": 0.22,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 55.8,
+      "elevDeg": 44,
+      "azimDeg": -10,
+      "dist": 14.6,
+      "lxKm": -0.05,
+      "ly": 0.1,
+      "lzKm": 0.17,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 60.1,
+      "elevDeg": 52,
+      "azimDeg": 16,
+      "dist": 14.4,
+      "lxKm": 0.78,
+      "ly": 0.12,
+      "lzKm": -1.15,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 63.4,
+      "elevDeg": 44,
+      "azimDeg": 28,
+      "dist": 12.6,
+      "lxKm": 0.92,
+      "ly": 0.14,
+      "lzKm": -1.35,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 66.4,
+      "elevDeg": 54,
+      "azimDeg": 38,
+      "dist": 14.6,
+      "lxKm": 0.72,
+      "ly": 0.1,
+      "lzKm": -1.05,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 68.5,
+      "elevDeg": 76,
+      "azimDeg": 12.3,
+      "dist": 21.2,
+      "lxKm": 0.55,
+      "ly": 0.06,
+      "lzKm": 0.07,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 70.7,
+      "elevDeg": 42,
+      "azimDeg": -56,
+      "dist": 14.4,
+      "lxKm": 1.34,
+      "ly": 0.12,
+      "lzKm": 0.18,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 74.0,
+      "elevDeg": 34,
+      "azimDeg": -44,
+      "dist": 12.6,
+      "lxKm": 1.58,
+      "ly": 0.14,
+      "lzKm": 0.21,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 77.0,
+      "elevDeg": 44,
+      "azimDeg": -34,
+      "dist": 14.6,
+      "lxKm": 1.23,
+      "ly": 0.1,
+      "lzKm": 0.16,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 81.3,
+      "elevDeg": 52,
+      "azimDeg": 6,
+      "dist": 14.4,
+      "lxKm": 0.62,
+      "ly": 0.12,
+      "lzKm": -1.02,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 84.6,
+      "elevDeg": 44,
+      "azimDeg": 18,
+      "dist": 12.6,
+      "lxKm": 0.73,
+      "ly": 0.14,
+      "lzKm": -1.2,
+      "fov": 32.0,
+      "hold": false
+    },
+    {
+      "t": 87.6,
+      "elevDeg": 54,
+      "azimDeg": 28,
+      "dist": 14.6,
+      "lxKm": 0.57,
+      "ly": 0.1,
+      "lzKm": -0.94,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 91.0,
+      "elevDeg": 60,
+      "azimDeg": 4,
+      "dist": 22.0,
+      "lxKm": 0,
+      "ly": 0.04,
+      "lzKm": 0,
+      "fov": 33.0,
+      "hold": false
+    },
+    {
+      "t": 94.6,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.0,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": false
+    },
+    {
+      "t": 97.5,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 28.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0,
+      "fov": 33.5,
+      "hold": true
+    }
+  ]
+}
