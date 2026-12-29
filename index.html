@@ -64,7 +64,7 @@
   .city-btn.static:hover { border-bottom-color: transparent; }
   .viewport.studio-matte .city-btn { color: #F5F2EC; border-bottom-color: rgba(245, 242, 236, 0.36); }
   .viewport.studio-matte .city-btn:hover { color: #FFF; border-bottom-color: rgba(255, 255, 255, 0.85); }
-  .city-menu { position: absolute; top: calc(100% + 10px); left: 0; min-width: 270px; max-height: min(72dvh, 520px); overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 6px; display: none; flex-direction: column; gap: 2px; box-shadow: 0 12px 32px rgba(0,0,0,0.45); }
+  .city-menu { position: absolute; top: calc(100% + 10px); left: 0; min-width: 270px; max-width: calc(100vw - 24px); max-height: min(72dvh, 520px); overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 6px; display: none; flex-direction: column; gap: 2px; box-shadow: 0 12px 32px rgba(0,0,0,0.45); }
   .city-menu.open { display: flex; }
   .city-filter-bar { position: sticky; top: -6px; z-index: 2; background: rgba(20, 19, 18, 0.96); padding: 4px 2px 6px; margin-bottom: 4px; border-bottom: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column; gap: 5px; }
   .city-search, .city-region-sel { width: 100%; box-sizing: border-box; background: rgba(255,255,255,0.07); color: #F5F2EC; border: 1px solid rgba(255,255,255,0.14); border-radius: 4px; padding: 6px 8px; font-family: 'Google Sans', sans-serif; font-size: 12px; outline: none; }
@@ -179,6 +179,8 @@
     .nav-pill { gap: 6px; }
     .brand-mark, .nav-sep, .city-btn { font-size: 11px; letter-spacing: 0.06em; }
     #placeTitle { max-width: 124px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: inline-block; vertical-align: bottom; }
+    .city-menu { width: min(320px, calc(100vw - 24px)); min-width: 0; max-height: 62dvh; }
+    .city-search, .city-region-sel { font-size: 16px; padding: 8px 10px; }
     .horizon-dock { width: calc(100vw - 16px); bottom: max(12px, env(safe-area-inset-bottom)); min-height: 48px; gap: 8px; padding-right: 10px; }
     .tour-btn { width: 44px; height: 48px; }
     .tour-btn .ico { width: 20px; height: 20px; }
