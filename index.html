@@ -148,7 +148,7 @@
 
   /* Discrete (?) About Popover */
   .about-wrap { position: relative; }
-  .about-pop { position: absolute; top: calc(100% + 8px); right: 0; width: 268px; padding: 14px 16px; display: none; flex-direction: column; gap: 10px; z-index: 46; box-shadow: 0 12px 32px rgba(0,0,0,0.48); font-size: 13px; line-height: 1.5; color: #CFC9BF; }
+  .about-pop { position: absolute; top: calc(100% + 8px); right: 0; width: 268px; max-width: calc(100vw - 24px); max-height: 75dvh; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 14px 16px; display: none; flex-direction: column; gap: 10px; z-index: 46; box-shadow: 0 12px 32px rgba(0,0,0,0.48); font-size: 13px; line-height: 1.5; color: #CFC9BF; }
   .about-pop.open { display: flex; }
   .about-pop p { margin: 0; }
   .about-pop a { color: #F5F2EC; text-decoration: none; border-bottom: 1px solid rgba(245,242,236,0.32); transition: border-color 0.14s, color 0.14s; }
@@ -261,11 +261,17 @@
           <p>Données d'élévation publiques <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Mapzen / AWS Terrarium</a> et fonds cartographiques <a href="https://opentopomap.org/" target="_blank" rel="noopener">OpenTopoMap</a> &amp; <a href="https://livingatlas.arcgis.com/wayback/" target="_blank" rel="noopener">Esri Wayback</a>.</p>
           <p>Réplique locale pour la grande région de Montréal basée sur <a href="https://github.com/alexanderchen/paper-terrain" target="_blank" rel="noopener">alexanderchen/paper-terrain</a>.</p>
           <div class="about-keys">
+            <div style="font-family:'Google Sans Code',monospace;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:#8A857E;margin-bottom:2px;">Ordinateur</div>
             <div class="about-key-row"><span>Naviguer</span><span><span class="kbd">←</span> <span class="kbd">→</span></span></div>
             <div class="about-key-row"><span>Lecture / Ouvrir</span><span class="kbd">Space</span></div>
             <div class="about-key-row"><span>Zoom</span><span><span class="kbd">+</span> <span class="kbd">−</span></span></div>
             <div class="about-key-row"><span>Orbiter</span><span class="kbd">Shift + Drag</span></div>
             <div class="about-key-row"><span>Retour / Fermer</span><span class="kbd">Esc</span></div>
+            <div style="font-family:'Google Sans Code',monospace;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:#8A857E;margin:8px 0 2px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.08);">Mobile / Tactile</div>
+            <div class="about-key-row"><span>Déplacer / Parcourir</span><span class="kbd">1 doigt</span></div>
+            <div class="about-key-row"><span>Zoomer / Pivoter</span><span class="kbd">2 doigts</span></div>
+            <div class="about-key-row"><span>Ouvrir / Repère</span><span class="kbd">Toucher</span></div>
+            <div class="about-key-row"><span>Changer de ville</span><span class="kbd">Menu ⌄</span></div>
           </div>
         </div>
       </div>
